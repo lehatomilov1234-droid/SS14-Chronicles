@@ -11,16 +11,16 @@
     wideAnimationRotation: -135
     damage:
       types:
-        Blunt: 10
-        Structural: 10
+        Blunt: 20
+        Structural: 20
     soundHit:
       collection: MetalThud
   - type: Wieldable
   - type: IncreaseDamageOnWield
     damage:
       types:
-        Blunt: 10
-        Structural: 10
+        Blunt: 20
+        Structural: 20
   - type: Item
     size: Large
 
@@ -48,8 +48,8 @@
     wideAnimationRotation: -135
     damage:
       types:
-        Blunt: 5
-        Structural: 5
+        Blunt: 10
+        Structural: 10
     soundHit:
       path: /Audio/Effects/tesla_consume.ogg
       params:
@@ -57,13 +57,13 @@
   - type: IncreaseDamageOnWield
     damage:
       types:
-        Blunt: 20
-        Structural: 25
+        Blunt: 40
+        Structural: 40
   - type: DamageOtherOnHit
     damage:
       types:
-        Blunt: 15
-        Structural: 15
+        Blunt: 30
+        Structural: 30
   - type: Item
     size: Ginormous
 
@@ -94,8 +94,8 @@
     wideAnimationRotation: -135
     damage:
       types:
-        Blunt: 5
-        Structural: 5
+        Blunt: 10
+        Structural: 10
     soundHit:
       path: /Audio/Effects/radpulse5.ogg
       params:
@@ -103,7 +103,7 @@
   - type: IncreaseDamageOnWield
     damage:
       types:
-        Blunt: 15
-        Structural: 15
+        Blunt: 30
+        Structural: 25
   - type: Item
     size: Ginormous

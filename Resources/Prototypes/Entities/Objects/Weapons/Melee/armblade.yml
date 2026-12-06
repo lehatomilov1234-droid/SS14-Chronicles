@@ -17,9 +17,9 @@
     attackRate: 1
     damage:
       types: # Same as energy sword, but slash/pierce instead of slash/heat
-        Slash: 15
-        Piercing: 15
-        Structural: 20
+        Slash: 20
+        Piercing: 20
+        Structural: 40
   - type: Item
     size: Normal
     sprite: Objects/Weapons/Melee/armblade.rsi

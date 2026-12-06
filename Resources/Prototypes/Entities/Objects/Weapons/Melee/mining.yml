@@ -19,13 +19,13 @@
         volume: -3
     damage:
       types:
-        Piercing: 5
+        Piercing: 10
   - type: Wieldable
   - type: IncreaseDamageOnWield
     damage:
       types:
-        Piercing: 10
-        Structural: 30
+        Piercing: 20
+        Structural: 50
   - type: Item
     size: Normal
     shape:
@@ -62,8 +62,8 @@
     attackRate: 4
     damage:
       types:
-        Piercing: 3
-        Structural: 15
+        Piercing: 6
+        Structural: 25
 
 - type: entity
   name: diamond tipped mining drill
@@ -83,8 +83,8 @@
     attackRate: 4
     damage:
       types:
-        Piercing: 6
-        Structural: 30
+        Piercing: 12
+        Structural: 50
 
 
 - type: entity
@@ -150,17 +150,17 @@
     wideAnimationRotation: -135
     damage:
       types:
-        Blunt: 6
-        Slash: 4
+        Blunt: 12
+        Slash: 8
     soundHit:
       collection: MetalThud
   - type: Wieldable
   - type: IncreaseDamageOnWield
     damage:
       types:
-        Blunt: 6
-        Slash: 2
-        Structural: 30
+        Blunt: 12
+        Slash: 4
+        Structural: 50
   - type: GunRequiresWield
   - type: DisarmMalus
   - type: Prying
@@ -181,7 +181,7 @@
     attackRate: 2
     damage:
       types:
-        Slash: 12
+        Slash: 24
   - type: EmbeddableProjectile
     sound: /Audio/Weapons/star_hit.ogg
     offset: -0.15,0.0
@@ -189,7 +189,7 @@
   - type: DamageOtherOnHit
     damage:
       types:
-        Slash: 10
+        Slash: 20
   - type: DisarmMalus
     malus: 0.225
   - type: ThrowingAngle
@@ -249,11 +249,11 @@
     wideAnimationRotation: -135
     damage:
       types:
-        Blunt: 3
-        Slash: 7
+        Blunt: 6
+        Slash: 14
   - type: IncreaseDamageOnWield
     damage:
       types:
-        Blunt: 2
-        Slash: 6
-        Structural: 20
+        Blunt: 4
+        Slash: 12
+        Structural: 35

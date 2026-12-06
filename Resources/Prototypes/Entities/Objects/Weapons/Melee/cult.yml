@@ -13,7 +13,7 @@
     attackRate: 1.5
     damage:
       types:
-        Slash: 12
+        Slash: 24
   - type: Item
     size: Normal
   - type: Clothing
@@ -37,7 +37,7 @@
     attackRate: 0.75
     damage:
       types:
-        Slash: 16
+        Slash: 32
   - type: Item
     size: Normal
   - type: Clothing
@@ -64,9 +64,9 @@
     attackRate: 0.75
     damage:
       types:
-        Blunt: 10
-        Slash: 10
-        Structural: 5
+        Blunt: 20
+        Slash: 20
+        Structural: 10
     soundHit:
       collection: MetalThud
   - type: Wieldable

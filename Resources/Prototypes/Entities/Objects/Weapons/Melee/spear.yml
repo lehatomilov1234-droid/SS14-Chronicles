@@ -39,7 +39,7 @@
     wideAnimationRotation: -135
     damage:
       types:
-        Piercing: 12
+        Piercing: 24
     angle: 0
     animation: WeaponArcThrust
     soundHit:
@@ -47,7 +47,7 @@
   - type: DamageOtherOnHit
     damage:
       types:
-        Piercing: 15
+        Piercing: 30
   - type: Item
     size: Ginormous
   - type: Clothing
@@ -77,7 +77,7 @@
   - type: IncreaseDamageOnWield
     damage:
       types:
-        Piercing: 4
+        Piercing: 8
   - type: Damageable
     damageContainer: Inorganic
   - type: Destructible
@@ -131,11 +131,11 @@
     wideAnimationRotation: -135
     damage:
       types:
-        Piercing: 15
+        Piercing: 30
   - type: DamageOtherOnHit
     damage:
       types:
-        Piercing: 18
+        Piercing: 36
   - type: Construction
     graph: SpearReinforced
 
@@ -151,11 +151,11 @@
     wideAnimationRotation: -135
     damage:
       types:
-        Piercing: 18
+        Piercing: 36
   - type: DamageOtherOnHit
     damage:
       types:
-        Piercing: 21
+        Piercing: 42
   - type: Construction
     graph: SpearPlasma
 
@@ -171,13 +171,13 @@
     wideAnimationRotation: -135
     damage:
       types:
-        Piercing: 10
-        Radiation: 8
+        Piercing: 20
+        Radiation: 16
   - type: DamageOtherOnHit
     damage:
       types:
-        Piercing: 12
-        Radiation: 9
+        Piercing: 24
+        Radiation: 18
   - type: Construction
     graph: SpearUranium
 

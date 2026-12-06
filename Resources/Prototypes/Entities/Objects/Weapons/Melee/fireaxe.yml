@@ -20,17 +20,17 @@
     damage:
       types:
         # axes are kinda like sharp hammers, you know?
-        Blunt: 5
-        Slash: 10
-        Structural: 10
+        Blunt: 10
+        Slash: 20
+        Structural: 20
     soundHit:
       collection: MetalThud
   - type: Wieldable
   - type: IncreaseDamageOnWield
     damage:
       types:
-        Slash: 10
-        Structural: 40
+        Slash: 20
+        Structural: 60
   - type: Item
     size: Ginormous
   - type: Clothing
