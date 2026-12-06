@@ -18,7 +18,7 @@
 
 - type: entity
   id: BasicHitscan
-  name: basic hitscan
+  name: basic laser ray
   categories: [ HideSpawnMenu ]
   components:
   - type: HitscanAmmo
@@ -38,45 +38,8 @@
 
 - type: entity
   parent: BasicHitscan
-  id: LaserHitscanBase
-  name: basic laser ray
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: LaserProjectile
-
-- type: entity
-  parent: LaserHitscanBase
   id: RedLightLaser
   name: red light laser ray
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: HitscanBasicDamage
-    damage:
-      types:
-        Heat: 7
-
-- type: entity
-  parent: LaserHitscanBase
-  id: RangeLaser
-  name: green laser
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: TargetFinderHitscan
-  - type: HitscanBasicVisuals
-    muzzleFlash:
-      sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
-      state: muzzle_laser_pointer
-    travelFlash:
-      sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
-      state: laser_pointer
-    impactFlash:
-      sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
-      state: impact_laser_pointer
-
-- type: entity
-  parent: LaserHitscanBase
-  id: RedLaser
-  name: red laser ray
   categories: [ HideSpawnMenu ]
   components:
   - type: HitscanBasicDamage
@@ -85,28 +48,18 @@
         Heat: 14
 
 - type: entity
-  parent: LaserHitscanBase
-  id: RedLaserMakeshift
+  parent: BasicHitscan
+  id: RedLaser
+  name: red laser ray
   categories: [ HideSpawnMenu ]
-  name: weak red laser ray
   components:
   - type: HitscanBasicDamage
     damage:
       types:
-        Heat: 10
-  - type: HitscanBasicVisuals
-    muzzleFlash:
-      sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
-      state: muzzle_laser_makeshift
-    travelFlash:
-      sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
-      state: beam_laser_makeshift
-    impactFlash:
-      sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
-      state: impact_laser_makeshift
+        Heat: 28
 
 - type: entity
-  parent: LaserHitscanBase
+  parent: BasicHitscan
   id: RedMediumLaser
   name: red amplified laser ray
   categories: [ HideSpawnMenu ]
@@ -114,31 +67,10 @@
   - type: HitscanBasicDamage
     damage:
       types:
-        Heat: 17
+        Heat: 34
 
 - type: entity
-  parent: LaserHitscanBase
-  id: XenoborgLaser
-  name: blue amplified laser ray
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: HitscanBasicDamage
-    damage:
-      types:
-        Heat: 17
-  - type: HitscanBasicVisuals
-    muzzleFlash:
-      sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
-      state: muzzle_beam_xenoborg
-    travelFlash:
-      sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
-      state: beam_xenoborg
-    impactFlash:
-      sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
-      state: impact_beam_xenoborg
-
-- type: entity
-  parent: LaserHitscanBase
+  parent: BasicHitscan
   id: RedHeavyLaser
   name: red high-energy laser ray
   categories: [ HideSpawnMenu ]
@@ -146,7 +78,7 @@
   - type: HitscanBasicDamage
     damage:
       types:
-        Heat: 28
+        Heat: 56
   - type: HitscanBasicVisuals
     muzzleFlash:
       sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
@@ -159,51 +91,7 @@
       state: impact_beam_heavy
 
 - type: entity
-  parent: RedMediumLaser
-  id: XenoborgFireLaser
-  name: xenoborg fire laser ray
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: HitscanBasicDamage
-    damage:
-      types:
-        Heat: 12
-  - type: HitscanBasicVisuals
-    muzzleFlash:
-      sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
-      state: muzzle_xeno_fire
-    travelFlash:
-      sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
-      state: beam_xeno_fire
-    impactFlash:
-      sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
-      state: impact_xeno_fire
-  - type: HitscanIgnite
-    igniteChance: 0.75
-
-- type: entity
-  parent: LaserHitscanBase
-  id: XenoborgHeavyLaser
-  name: blue high-energy laser ray
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: HitscanBasicDamage
-    damage:
-      types:
-        Heat: 25
-  - type: HitscanBasicVisuals
-    muzzleFlash:
-      sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
-      state: muzzle_beam_xenoborg_heavy
-    travelFlash:
-      sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
-      state: beam_xenoborg_heavy
-    impactFlash:
-      sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
-      state: impact_beam_xenoborg_heavy
-
-- type: entity
-  parent: LaserHitscanBase
+  parent: BasicHitscan
   id: RedLaserPractice
   name: red practice laser ray
   categories: [ HideSpawnMenu ]
@@ -222,8 +110,8 @@
   - type: HitscanBasicDamage
     damage:
       types:
-        Heat: 10
-        Radiation: 10
+        Heat: 20
+        Radiation: 20
   - type: HitscanBasicVisuals
     muzzleFlash:
       sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
@@ -244,7 +132,7 @@
   - type: HitscanBasicDamage
     damage:
       types:
-        Heat: 35
+        Heat: 60
   - type: HitscanBasicVisuals
     muzzleFlash:
       sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
@@ -257,7 +145,7 @@
       state: impact_blue
 
 - type: entity
-  parent: LaserHitscanBase
+  parent: BasicHitscan
   id: RedShuttleLaser
   name: shuttle class red laser ray
   categories: [ HideSpawnMenu ]
@@ -267,8 +155,8 @@
   - type: HitscanBasicDamage
     damage:
       types:
-        Heat: 45
-        Structural: 12
+        Heat: 80
+        Structural: 40
   - type: HitscanBasicVisuals
     muzzleFlash:
       sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
@@ -281,7 +169,7 @@
       state: impact_beam_heavy2
 
 - type: entity
-  parent: LaserHitscanBase
+  parent: BasicHitscan
   id: DebugLaser
   name: debug laser ray
   suffix: DEBUG

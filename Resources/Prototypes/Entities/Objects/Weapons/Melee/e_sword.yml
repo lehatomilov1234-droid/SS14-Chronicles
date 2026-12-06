@@ -14,9 +14,7 @@
       path: /Audio/Weapons/ebladehum.ogg
   - type: ComponentToggler
     components:
-    - type: Tool
-      qualities:
-      - Slicing
+    - type: Sharp
     - type: DisarmMalus
       malus: 0.6
     - type: Execution
@@ -42,15 +40,15 @@
         variation: 0.125
     activatedDamage:
       types:
-        Slash: 15
-        Heat: 15
-        Structural: 12
+        Slash: 30
+        Heat: 30
+        Structural: 35
   - type: MeleeWeapon
     wideAnimationRotation: -135
     attackRate: 1
     damage:
       types:
-        Blunt: 4.5
+        Blunt: 7
   - type: Item
     size: Small
   - type: UseDelay
@@ -77,11 +75,10 @@
 
 - type: entity
   name: energy sword
-  parent: BaseMeleeWeaponEnergy # Corvax-Contraband: do not inherit a marker for hidden properties.
+  parent: [BaseMeleeWeaponEnergy, BaseSyndicateContraband]
   id: EnergySword
   description: A very loud & dangerous sword with a beam made of pure, concentrated plasma. Cuts through unarmored targets like butter.
   components:
-  - type: ItemToggleExaminableStatus
   - type: Sprite
     sprite: Objects/Weapons/Melee/e_sword.rsi
     layers:
@@ -102,7 +99,6 @@
   id: EnergyDaggerLoud
   description: A not as loud and dangerous dagger with a beam made of pure, concentrated plasma. This one is completely undisguised.
   components:
-  - type: ItemToggleExaminableStatus
   - type: ItemToggle
     soundActivate:
       path: /Audio/Weapons/ebladeon.ogg
@@ -120,8 +116,8 @@
         variation: 0.250
     activatedDamage:
         types:
-            Slash: 10
-            Heat: 10
+            Slash: 20
+            Heat: 20
     deactivatedSecret: true
   - type: ItemToggleActiveSound
     activeSound:
@@ -130,9 +126,7 @@
         volume: -3
   - type: ComponentToggler
     components:
-    - type: Tool
-      qualities:
-      - Slicing
+    - type: Sharp
     - type: DisarmMalus
       malus: 0.4
     - type: Execution
@@ -192,19 +186,17 @@
         variation: 0.250
     activatedDamage:
       types:
-        Slash: 10
-        Heat: 10
-    deactivatedSecret: true
-  # Corvax-Contraband: activation must not re-add the removed legality marker.
+        Slash: 20
+        Heat: 20
   - type: ComponentToggler
     components:
-    - type: Tool
-      qualities:
-      - Slicing
+    - type: Sharp
     - type: DisarmMalus
       malus: 0.4
     - type: Execution
       doAfterDuration: 4.0
+    - type: Contraband
+      severity: Syndicate
   - type: Sprite
     sprite: Objects/Weapons/Melee/e_dagger.rsi
     layers:
@@ -264,16 +256,15 @@
 
 - type: entity
   name: energy cutlass
-  parent: BaseMeleeWeaponEnergy # Corvax-Contraband: do not inherit a marker for hidden properties.
+  parent: [BaseMeleeWeaponEnergy, BaseMajorContraband]
   id: EnergyCutlass
   description: An exotic energy weapon.
   components:
-  - type: ItemToggleExaminableStatus
   - type: ItemToggleMeleeWeapon
     activatedDamage:
         types:
-            Slash: 10
-            Heat: 12
+            Slash: 20
+            Heat: 24
     deactivatedSecret: true
   - type: Sprite
     sprite: Objects/Weapons/Melee/e_cutlass.rsi
@@ -289,11 +280,10 @@
 
 - type: entity
   name: double-bladed energy sword
-  parent: [BaseCorvaxContraband435, BaseMeleeWeaponEnergy] # Corvax-Contraband: explicit exception to the wiki.
+  parent: [BaseMeleeWeaponEnergy, BaseSyndicateContraband]
   id: EnergySwordDouble
   description: Syndicate Command Interns thought that having one blade on the energy sword was not enough. This can be stored in pockets.
   components:
-  - type: ItemToggleExaminableStatus
   - type: ItemToggle
     onUse: false # wielding events control it instead
     onActivate: false # prevents the weapon from being able to be turned on when it is on the ground
@@ -313,8 +303,9 @@
         variation: 0.250
     activatedDamage:
         types:
-            Slash: 12
-            Heat: 12
+            Slash: 24
+            Heat: 24
+            Structural: 25
   - type: ItemToggleActiveSound
     activeSound:
       path: /Audio/Weapons/ebladehum.ogg
@@ -322,13 +313,11 @@
         volume: 3
   - type: ComponentToggler
     components:
+    - type: Sharp
     - type: DisarmMalus
       malus: 0.7
     - type: Execution
       doAfterDuration: 4.0
-    - type: Tool
-      qualities:
-      - Slicing
   - type: Wieldable
     wieldSound: null # esword light sound instead
   - type: MeleeWeapon
@@ -337,7 +326,7 @@
     angle: 100
     damage:
       types:
-        Blunt: 4.5
+        Blunt: 8
   - type: Sprite
     sprite: Objects/Weapons/Melee/e_sword_double.rsi
     layers:
@@ -368,7 +357,7 @@
     range: 2.0
     damage:
       types:
-        Blunt: 4.5
+        Blunt: 8
   - type: ItemToggleMeleeWeapon
     activatedSoundOnSwing:
       path: /Audio/Weapons/eblademiss.ogg
@@ -377,14 +366,13 @@
         variation: 0.250
     activatedDamage:
       types:
-        Slash: 20
-        Heat: 20
+        Slash: 25
+        Heat: 25
+        Structural: 40
   - type: MeleeRequiresWield
   - type: HeldSpeedModifier #slowdown is what balances this compared to a dsword
     walkModifier: 0.6
     sprintModifier: 0.6
-    weightlessAcceleration: 0.6
-    zeroGravityModifier: 0.6
   - type: UseDelay
     delay: 1.5
   - type: Sprite

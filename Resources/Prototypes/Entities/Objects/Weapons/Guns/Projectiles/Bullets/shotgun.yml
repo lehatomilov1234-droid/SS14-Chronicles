@@ -10,8 +10,9 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 45
-        Structural: 30
+        Piercing: 60
+        Structural: 25
+
 
 - type: entity
   parent: BaseBullet
@@ -26,9 +27,9 @@
   - type: Projectile
     damage:
       types:
-        Blunt: 10
+        Blunt: 15
   - type: StaminaDamageOnCollide
-    damage: 27 # 4 hits to stun
+    damage: 40 # 3 hits to stun
 
 - type: entity
   parent: BaseBullet
@@ -39,8 +40,8 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 10
-        Structural: 6
+        Piercing: 20
+        Structural: 20
 
 - type: entity
   parent: PelletShotgun
@@ -61,8 +62,8 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 7
-        Heat: 3
+        Piercing: 14
+        Heat: 6
   - type: IgnitionSource
     ignited: true
 
@@ -111,8 +112,8 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 3
-        Slash: 3
+        Piercing: 6
+        Slash: 6
 
 - type: entity
   parent: PelletShotgunImprovised
@@ -125,7 +126,7 @@
     spread: 45
 
 - type: entity
-  parent: [ SolutionAmmo, SolutionToolVeryTiny, BaseBulletPractice ]
+  parent: BaseBulletPractice
   id: PelletShotgunTranquilizer
   categories: [ HideSpawnMenu ]
   name: pellet (.50 tranquilizer)
@@ -134,8 +135,12 @@
     damage:
       types:
         Blunt: 1
+  - type: SolutionContainerManager
+    solutions:
+      ammo:
+        maxVol: 15
   - type: SolutionInjectOnProjectileHit
-    transferAmount: 7.5
+    transferAmount: 15
     solution: ammo
 
 - type: entity
@@ -155,7 +160,7 @@
           !type:PhysShapeAabb
           bounds: "-0.1,-0.1,0.1,0.1"
         mask:
-        - BulletImpassable
+          - BulletImpassable
   - type: Sprite
     sprite: Objects/Weapons/Guns/Projectiles/projectiles2.rsi
     state: buckshot-flare
@@ -183,7 +188,7 @@
     deleteOnCollide: false
     damage:
       types:
-        Heat: 5
+        Heat: 10
 
 - type: entity
   parent: BaseBulletUranium
@@ -194,8 +199,8 @@
   - type: Projectile
     damage:
       types:
-        Radiation: 5
-        Piercing: 5
+        Radiation: 10
+        Piercing: 10
 
 - type: entity
   parent: PelletShotgunUranium
@@ -222,7 +227,8 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 25
+        Piercing: 40
+        Structural: 10
 
 - type: entity
   parent: PelletGrapeshot
@@ -251,7 +257,7 @@
     deleteOnCollide: false
     damage:
       types:
-        Slash: 25
+        Slash: 50
 
 - type: entity
   parent: PelletGlass
