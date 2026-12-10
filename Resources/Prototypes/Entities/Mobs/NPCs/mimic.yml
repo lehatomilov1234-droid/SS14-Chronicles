@@ -1,14 +1,70 @@
 - type: entity
+  name: Robust Softdrinks
+  id: MobMimicSleeping
+  parent: BaseStructure
+  description: A softdrink vendor provided by Robust Industries, LLC.
+  components:
+  - type: Sprite
+    sprite: Structures/Machines/VendingMachines/cola.rsi
+    layers:
+    - state: "off"
+    - state: normal-unshaded
+      shader: unshaded
+  - type: PointLight
+    radius: 1.5
+    energy: 1.5
+    color: "#38b5ff"
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.35,-0.35,0.35,0.35"
+        density: 1000
+        mask:
+        - MachineMask
+        layer:
+        - MachineLayer
+  - type: Damageable
+    damageContainer: Inorganic
+  - type: TriggerOnActivate
+  - type: DamageOnTrigger
+    damage:
+      types:
+        Blunt: 5
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 1
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          MobMimic:
+            min: 1
+            max: 1
+      - !type:PlaySoundBehavior
+        sound:
+          path: /Audio/Effects/metal_slam2.ogg
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
   name: mimic
   id: MobMimic
   parent: [ SimpleMobBase, MobCombat ]
-  description: Surprise. # When this gets a proper write this should use the object's actual description >:)
+  description: Surprise.
   components:
   - type: Tag
     tags:
     - FootstepSound
   - type: InputMover
   - type: MobMover
+  - type: HTN
+    rootTask:
+      task: SimpleHostileCompound
   - type: NpcFactionMember
     factions:
     - SimpleHostile
@@ -36,10 +92,16 @@
     animation: WeaponArcFist
     damage:
       types:
-        Blunt: 20
+        Blunt: 50
+  - type: MeleeThrowOnHit
+    stunTime: 1.5
   - type: MovementSpeedModifier
-    baseWalkSpeed : 1
-    baseSprintSpeed : 1
+    baseWalkSpeed: 2.2
+    baseSprintSpeed: 2.2
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      150: Dead
   - type: Butcherable
     spawned:
     - id: DrinkChangelingStingCan

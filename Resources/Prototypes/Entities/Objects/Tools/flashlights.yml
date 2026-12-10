@@ -112,7 +112,7 @@
     wideAnimationRotation: 90
     damage:
       types:
-        Blunt: 10
+        Blunt: 15
     soundHit:
       collection: MetalThud
   - type: Item

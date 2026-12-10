@@ -34,14 +34,14 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      20: Dead
+      40: Dead
     stateAlertDict:
       Alive: BorgHealth
       Dead: BorgDead
     showOverlays: false
   - type: SlowOnDamage
     speedModifierThresholds:
-      10: 0.7
+      20: 0.7
   - type: MeleeWeapon
     altDisarm: false
     angle: 0
@@ -50,7 +50,7 @@
     animation: WeaponArcClaw
     damage:
       types:
-        Slash: 6 # Pretty whatever on their own, but their strength is in numbers
+        Slash: 16 # Pretty whatever on their own, but their strength is in numbers
   - type: Tag
     tags:
       - DoorBumpOpener
@@ -114,10 +114,10 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      60: Dead
+      150: Dead
   - type: MovementSpeedModifier #Even slower then the ranged variant, to make them even easier to hit
     baseWalkSpeed: 0.75
     baseSprintSpeed: 1.75
   - type: SlowOnDamage
     speedModifierThresholds:
-      25: 0.7
+      100: 0.7

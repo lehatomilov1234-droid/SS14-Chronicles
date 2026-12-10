@@ -16,7 +16,7 @@
     swingLeft: true
     damage:
       types:
-        Slash: 6
+        Slash: 12
   - type: Item
     sprite: Objects/Tools/Hydroponics/hoe.rsi
     storedSprite:
@@ -42,7 +42,7 @@
     wideAnimationRotation: 90
     damage:
       types:
-        Slash: 7
+        Slash: 14
   - type: Item
     sprite: Objects/Tools/Hydroponics/clippers.rsi
     storedRotation: -90
@@ -64,7 +64,7 @@
     wideAnimationRotation: 135
     damage:
       types:
-        Slash: 10
+        Slash: 20
   - type: Item
     size: Normal
   - type: Clothing
@@ -96,8 +96,8 @@
     swingLeft: true
     damage:
       types:
-        Slash: 8
-        Piercing: 2
+        Slash: 16
+        Piercing: 4
   - type: Item
     sprite: Objects/Tools/Hydroponics/hatchet.rsi
     storedSprite:
@@ -123,8 +123,8 @@
     wideAnimationRotation: 45
     damage:
       types:
-        Blunt: 8
-        Piercing: 2 # I guess you can stab it into them?
+        Blunt: 16
+        Piercing: 4 # I guess you can stab it into them?
     soundHit:
       collection: MetalThud
   - type: Item

@@ -686,7 +686,7 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 15
+        Slash: 22
   - type: Sprite
     sprite: Objects/Materials/Mob/sharktooth.rsi
     layers:

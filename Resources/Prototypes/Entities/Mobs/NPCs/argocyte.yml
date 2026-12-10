@@ -37,7 +37,7 @@
     animation: WeaponArcBite
     damage:
       types:
-        Slash: 5
+        Slash: 10
   - type: Flammable
     fireSpread: true
     canResistFire: true
@@ -73,7 +73,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      30: Dead
+      50: Dead
   - type: Butcherable
     spawned:
     - id: FoodMeatXeno
@@ -84,7 +84,7 @@
   - type: MeleeWeapon
     damage:
       types:
-        Blunt: 3
+        Blunt: 6
 
 - type: entity
   parent: BaseMobArgocyte
@@ -126,7 +126,7 @@
   - type: MeleeWeapon
     damage:
       types:
-        Blunt: 3
+        Blunt: 6
 
 - type: entity
   parent: BaseMobArgocyte
@@ -147,7 +147,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      30: Dead
+      50: Dead
   - type: Butcherable
     spawned:
     - id: FoodMeatXeno
@@ -166,7 +166,7 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 3
+        Slash: 6
 
 - type: entity
   parent: BaseMobArgocyte
@@ -187,7 +187,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      60: Dead
+      100: Dead
   - type: Butcherable
     spawned:
     - id: FoodMeatXeno
@@ -213,7 +213,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      100: Dead
+      150: Dead
   - type: Butcherable
     spawned:
     - id: FoodMeatXeno
@@ -240,7 +240,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      100: Dead
+      150: Dead
   - type: Butcherable
     spawned:
     - id: FoodMeatXeno
@@ -248,8 +248,8 @@
   - type: MeleeWeapon
     damage:
       types:
-        Blunt: 2.5
-        Slash: 7.5
+        Blunt: 5
+        Slash: 10
 
 - type: entity
   parent: BaseMobArgocyte
@@ -269,7 +269,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      100: Dead
+      150: Dead
   - type: Butcherable
     spawned:
     - id: FoodMeatXeno
@@ -277,8 +277,8 @@
   - type: MeleeWeapon
     damage:
       types:
-        Blunt: 3.5
-        Slash: 3.5
+        Blunt: 5
+        Slash: 10
   - type: MovementSpeedModifier
     baseSprintSpeed : 5
     baseWalkSpeed: 4.5
@@ -301,7 +301,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      150: Dead
+      200: Dead
   - type: Butcherable
     spawned:
     - id: FoodMeatXeno
@@ -310,7 +310,7 @@
     damage:
       types:
         Blunt: 5
-        Slash: 10
+        Slash: 15
         Structural: 5
 
 - type: entity
@@ -332,7 +332,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      150: Dead
+      200: Dead
   - type: Butcherable
     spawned:
     - id: FoodMeatXeno
@@ -341,7 +341,7 @@
     damage:
       types:
         Blunt: 15
-        Slash: 5
+        Slash: 10
         Structural: 5
   - type: MovementSpeedModifier
     baseSprintSpeed : 6.5
@@ -365,7 +365,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      300: Dead
+      350: Dead
   - type: Butcherable
     spawned:
     - id: FoodMeatXeno
@@ -373,7 +373,7 @@
   - type: MeleeWeapon
     damage:
       types:
-        Blunt: 10
+        Blunt: 15
         Slash: 15
         Structural: 10
   - type: MovementSpeedModifier
@@ -416,12 +416,12 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      500: Dead
+      600: Dead
   - type: MeleeWeapon
     damage:
       types:
-        Blunt: 25
-        Structural: 25
+        Blunt: 30
+        Structural: 30
   - type: MovementSpeedModifier
     baseSprintSpeed : 3
     baseWalkSpeed: 3

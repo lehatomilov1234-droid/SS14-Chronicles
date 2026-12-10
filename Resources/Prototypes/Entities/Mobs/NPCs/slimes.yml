@@ -97,9 +97,9 @@
     animation: WeaponArcPunch
     damage:
       types:
-        Blunt: 6
-        Structural: 4
-        Caustic: 4
+        Blunt: 12
+        Structural: 8
+        Caustic: 8
   - type: InteractionPopup
     successChance: 0.5
     interactSuccessString: petting-success-slimes
@@ -189,10 +189,10 @@
     - type: MeleeWeapon
       damage:
         types:
-          Blunt: 6
-          Structural: 4
-          Caustic: 1
-          Poison: 4
+          Blunt: 12
+          Structural: 8
+          Caustic: 2
+          Poison: 6
 
 - type: entity
   name: green slime
@@ -229,9 +229,9 @@
     - type: MeleeWeapon
       damage:
         types:
-          Blunt: 6
-          Structural: 4
-          Caustic: 4
+          Blunt: 12
+          Structural: 8
+          Caustic: 8
 
 - type: entity
   name: yellow slime

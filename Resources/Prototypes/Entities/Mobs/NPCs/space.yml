@@ -34,7 +34,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      80: Dead
+      150: Dead
   - type: Stamina
     baseCritThreshold: 150
   - type: MovementAlwaysTouching
@@ -55,8 +55,8 @@
     animation: WeaponArcClaw
     damage:
       types:
-        Blunt: 5
-        Slash: 10
+        Blunt: 10
+        Slash: 20
   - type: Tag
     tags:
     - DoorBumpOpener
@@ -143,8 +143,8 @@
     animation: WeaponArcClaw
     damage:
       types:
-        Blunt: 9
-        Slash: 2
+        Blunt: 18
+        Slash: 4
   - type: MovementSpeedModifier
     baseWalkSpeed: 3.5
     baseSprintSpeed: 4.5
@@ -174,7 +174,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      60: Dead
+      100: Dead
 
 - type: entity
   id: MobKangarooSpaceSalvage
@@ -201,7 +201,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      45: Dead
+      60: Dead
   - type: Stamina
     baseCritThreshold: 150
   - type: DamageStateVisuals
@@ -241,8 +241,8 @@
     animation: WeaponArcBite
     damage:
       types:
-        Piercing: 6
-        Poison: 4
+        Piercing: 12
+        Poison: 6
   - type: SolutionContainerManager
     solutions:
       melee:
@@ -347,8 +347,8 @@
       animation: WeaponArcBite
       damage:
         types:
-          Piercing: 6
-          Poison: 4
+          Piercing: 12
+          Poison: 6
     - type: SolutionContainerManager
       solutions:
         melee:

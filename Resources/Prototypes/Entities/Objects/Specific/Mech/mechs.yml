@@ -46,8 +46,8 @@
     attackRate: 0.75
     damage:
       types:
-        Blunt: 25 #thwack
-        Structural: 20
+        Blunt: 35 #thwack
+        Structural: 40
     soundHit:
       collection: MetalThud
   - type: Puller
@@ -286,8 +286,8 @@
     attackRate: 0.8
     damage:
       types:
-        Blunt: 10 #thwack
-        Structural: 2
+        Blunt: 15 #thwack
+        Structural: 4
   - type: MovementSpeedModifier
     baseWalkSpeed: 2.25
     baseSprintSpeed: 3.6

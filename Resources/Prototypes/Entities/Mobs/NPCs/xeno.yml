@@ -60,10 +60,10 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      50: Dead
+      150: Dead
   - type: SlowOnDamage
     speedModifierThresholds:
-      25: 0.5
+      100: 0.5
   - type: Stamina
     baseCritThreshold: 200
   - type: Bloodstream
@@ -79,7 +79,7 @@
     animation: WeaponArcBite
     damage:
       types:
-        Piercing: 6
+        Piercing: 25
   - type: DamageStateVisuals
     states:
       Alive:
@@ -137,12 +137,12 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      100: Dead
+      250: Dead
   - type: Stamina
     baseCritThreshold: 300
   - type: SlowOnDamage
     speedModifierThresholds:
-      50: 0.7
+      150: 0.7
   - type: Fixtures
     fixtures:
       fix1:
@@ -170,14 +170,14 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      80: Dead
+      100: Dead
   - type: SlowOnDamage
     speedModifierThresholds:
-      40: 0.7
+      75: 0.7
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 6
+        Slash: 20
   - type: MovementSpeedModifier
     baseSprintSpeed: 4
   - type: Fixtures
@@ -207,15 +207,15 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      300: Dead
+      500: Dead
   - type: SlowOnDamage
     speedModifierThresholds:
-      150: 0.7
+      350: 0.7
   - type: MovementSpeedModifier
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 12
+        Slash: 35
   - type: Fixtures
     fixtures:
       fix1:
@@ -246,13 +246,13 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      100: Dead
+      300: Dead
   - type: MovementSpeedModifier
     baseSprintSpeed: 4
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 10
+        Slash: 25
   - type: SlowOnDamage
     speedModifierThresholds:
       50: 0.7
@@ -285,7 +285,7 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 5
+        Slash: 15
   - type: Fixtures
     fixtures:
       fix1:
@@ -328,10 +328,10 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      50: Dead
+      75: Dead
   - type: SlowOnDamage
     speedModifierThresholds:
-      25: 0.7
+      50: 0.7
   - type: HTN
     rootTask:
       task: SimpleRangedHostileCompound
@@ -402,7 +402,7 @@
     animation: WeaponArcBite
     damage:
       types:
-        Piercing: 5
+        Piercing: 15
   - type: SolutionContainerManager
     solutions:
       melee:
@@ -507,7 +507,7 @@
     animation: WeaponArcBite
     damage:
       types:
-        Slash: 5
+        Slash: 25
   - type: DamageStateVisuals
     states:
       Alive:
@@ -548,7 +548,7 @@
       250: Dead
   - type: SlowOnDamage
     speedModifierThresholds:
-      120: 0.7
+      150: 0.7
   - type: MovementSpeedModifier
     baseSprintSpeed: 3.7
   - type: Fixtures

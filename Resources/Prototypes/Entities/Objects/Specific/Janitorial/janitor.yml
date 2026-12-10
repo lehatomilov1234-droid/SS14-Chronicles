@@ -20,7 +20,7 @@
   - type: MeleeWeapon
     damage:
       types:
-        Blunt: 10
+        Blunt: 15
     soundHit:
       collection: MetalThud
   - type: Spillable
@@ -368,7 +368,7 @@
     wideAnimationRotation: 45
     damage:
       types:
-        Piercing: 3
+        Piercing: 6
     soundHit:
       path: "/Audio/Weapons/bladeslice.ogg"
 

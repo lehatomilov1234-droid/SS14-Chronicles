@@ -36,7 +36,7 @@
     - type: MobThresholds
       thresholds:
         0: Alive
-        100: Dead
+        150: Dead
     - type: Butcherable
       spawned:
       - id: FoodMeatChicken
@@ -184,7 +184,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      35: Dead
+      50: Dead
   - type: Fixtures
     fixtures:
       fix1:
@@ -201,8 +201,8 @@
     damage:
       types:
         Blunt: 3
-        Piercing: 3
-        Slash: 3
+        Piercing: 6
+        Slash: 6
     animation: WeaponArcBite
   - type: Climbing
   - type: NameIdentifier
