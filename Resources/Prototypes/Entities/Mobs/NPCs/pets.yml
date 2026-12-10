@@ -767,7 +767,7 @@
       path: /Audio/Effects/bite.ogg
     damage:
       types:
-        Piercing: 8
+        Piercing: 16
         Poison: 8
   - type: Spider
     spawnsWebsAsNonPlayer: false

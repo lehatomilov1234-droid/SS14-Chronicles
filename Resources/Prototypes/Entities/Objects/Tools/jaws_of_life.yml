@@ -64,7 +64,7 @@
     wideAnimationRotation: 90
     damage:
       types:
-        Blunt: 10
+        Blunt: 20
     soundHit:
       collection: MetalThud
 
@@ -116,7 +116,7 @@
   - type: MeleeWeapon
     damage:
       types:
-        Blunt: 14
+        Blunt: 28
   - type: StaticPrice
     price: 1000
 

@@ -125,7 +125,7 @@
   - type: MeleeWeapon
     damage:
       types:
-        Blunt: 5
+        Blunt: 20
   - type: PhysicalComposition
     materialComposition:
       Steel: 100
@@ -205,7 +205,7 @@
     attackRate: 0.9
     damage:
       types:
-        Blunt: 7.5
+        Blunt: 15
 
 - type: entity
   parent: DoubleEmergencyOxygenTank
