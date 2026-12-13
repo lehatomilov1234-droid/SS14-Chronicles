@@ -1,0 +1,55 @@
+# Chronicles-Atmos-Start
+# Author: Chronicles Dev Team
+# Description: Orbital Gas Collector prototype
+
+- type: entity
+  name: Орбитальный газовый коллектор
+  description: Пассивный компрессор-воздухозаборник, улавливающий разреженные газы с высокой орбиты. Требует фильтрации полученной смеси.
+  id: ChroniclesGasCollector
+  suffix: Chronicles, 300kPa
+  placement:
+    mode: SnapgridCenter
+  components:
+    - type: Clickable
+    - type: InteractionOutline
+    - type: Physics
+      canCollide: false
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape:
+            !type:PhysShapeCircle
+            radius: .4
+          density: 190
+          mask:
+            - MachineMask
+    - type: Transform
+      anchored: true
+    - type: Anchorable
+      flags:
+        - Anchorable
+    - type: Pullable
+    - type: Sprite
+      sprite: Structures/Piping/Atmospherics/miners.rsi
+      state: miner
+    - type: ApcPowerReceiver
+      powerLoad: 1500
+    - type: ExtensionCableReceiver
+    - type: AtmosDevice
+    - type: GasCollector
+      mode: Standard
+      cycleInterval: 60
+      maxExternalPressure: 300
+      moderateMinMoles: 5
+      moderateMaxMoles: 13
+      moderatePowerLoad: 1500
+      standardMinMoles: 10
+      standardMaxMoles: 25
+      standardPowerLoad: 3000
+      highPerfMinMoles: 18
+      highPerfMaxMoles: 42
+      highPerfPowerLoad: 10000
+    - type: GuideHelp
+      guides:
+        - GasMiningAndStorage
+# Chronicles-Atmos-End
