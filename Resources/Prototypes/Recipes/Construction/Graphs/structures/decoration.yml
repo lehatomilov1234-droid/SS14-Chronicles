@@ -1,26 +1,26 @@
-- type: constructionGraph
-  id: OrnateStatueClown
+﻿- type: constructionGraph
+  id: BananiumStatueClown
   start: start
   graph:
     - node: start
       edges:
-        - to: ornateStatueClown
+        - to: bananiumStatue
           completed:
             - !type:SnapToGrid
               southRotation: true
           steps:
-            - material: Gold
-              amount: 8
+            - material: Bananium
+              amount: 10
               doAfter: 10
 
-    - node: ornateStatueClown
-      entity: StatueOrnateClown
+    - node: bananiumStatue
+      entity: StatueBananiumClown
       edges:
         - to: start
           completed:
           - !type:SpawnPrototype
-                prototype: IngotGold1
-                amount: 8
+                prototype: MaterialBananium1
+                amount: 10
           - !type:DeleteEntity {}
           steps:
             - tool: Anchoring
@@ -57,7 +57,7 @@
     - to: eyes
       steps:
       - material: Diamond
-        amount: 2
+        amount: 5
         doAfter: 2
   - node: eyes
     entity: CarpStatueEyes
@@ -66,7 +66,7 @@
       completed:
       - !type:SpawnPrototype
         prototype: MaterialDiamond1
-        amount: 2
+        amount: 5
       steps:
       - tool: Prying
         doAfter: 2

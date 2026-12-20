@@ -10,7 +10,7 @@
               southRotation: true
           steps:
             - material: MetalRod
-              amount: 2
+              amount: 4
 
     - node: Catwalk
       entity: Catwalk
@@ -19,7 +19,7 @@
           completed:
           - !type:SpawnPrototype
                 prototype: PartRodMetal1
-                amount: 2
+                amount: 4
           - !type:DeleteEntity {}
           steps:
             - tool: Cutting

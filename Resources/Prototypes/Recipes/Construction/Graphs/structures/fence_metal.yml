@@ -39,7 +39,7 @@
       - tool: Welding
         doAfter: 4.0
       - tool: Cutting
-        doAfter: 1.0
+        doAfter: 2.0
 
   - node: corner
     entity: FenceMetalCorner

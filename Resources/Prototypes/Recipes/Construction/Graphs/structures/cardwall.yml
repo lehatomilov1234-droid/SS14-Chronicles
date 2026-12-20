@@ -7,7 +7,7 @@
     - to: cardwall
       steps:
         - material: Cardboard
-          amount: 3
+          amount: 6
           doAfter: 3
   - node: cardwall
     entity: Cardwall
@@ -18,7 +18,7 @@
         sound: /Audio/Items/Toys/ToyFall2.ogg
       - !type:SpawnPrototype
             prototype: MaterialCardboard1
-            amount: 3
+            amount: 6
       - !type:DeleteEntity {}
       steps:
       - tool: Slicing

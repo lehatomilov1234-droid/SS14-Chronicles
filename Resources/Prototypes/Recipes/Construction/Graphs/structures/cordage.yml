@@ -10,7 +10,7 @@
         southRotation: true
       steps:
       - material: Bananium 
-        amount: 1
+        amount: 3
         doAfter: 0
 
   - node: detonationCable
@@ -20,7 +20,7 @@
       completed:
       - !type:SpawnPrototype
         prototype: CableDetStack1
-        amount: 1
+        amount: 3
       - !type:DeleteEntity {}
       steps:
       - tool: Cutting

@@ -10,7 +10,7 @@
         value: false
       steps:
       - material: Steel
-        amount: 4
+        amount: 5
         doAfter: 2
 
   - node: assembly
@@ -33,7 +33,7 @@
       completed:
       - !type:SpawnPrototype
         prototype: SheetSteel1
-        amount: 4
+        amount: 5
       - !type:DeleteEntity {}
       steps:
       - tool: Welding
@@ -75,7 +75,7 @@
       - !type:EntityAnchored {}
       steps:
       - material: ReinforcedGlass
-        amount: 1
+        amount: 2
         doAfter: 2
     - to: wired
       conditions:
@@ -96,7 +96,7 @@
       - !type:EntityAnchored {}
       steps:
       - material: ReinforcedGlass
-        amount: 1
+        amount: 2
         doAfter: 2
       - tool: Screwing
         doAfter: 2.5
@@ -109,7 +109,7 @@
         emptyAtUser: true
       - !type:SpawnPrototype
         prototype: SheetRGlass1
-        amount: 1
+        amount: 2
       steps:
       - tool: Prying
         doAfter: 5
@@ -133,7 +133,7 @@
       completed:
       - !type:SpawnPrototype
         prototype: SheetRGlass1
-        amount: 1
+        amount: 2
       steps:
       - tool: Prying
         doAfter: 2
@@ -142,7 +142,7 @@
       conditions:
       - !type:WirePanel {}
       steps:
-      - material: Steel
+      - material: MetalRod
         amount: 2
         doAfter: 2
 
@@ -151,6 +151,9 @@
       - !type:WirePanel {}
       steps:
       - material: Plasteel
+        amount: 4
+        doAfter: 2
+      - material: MetalRod
         amount: 2
         doAfter: 2
 
@@ -183,7 +186,7 @@
       - !type:WirePanel {}
       steps:
       - material: Steel
-        amount: 2
+        amount: 4
         doAfter: 2
 
     - to: highSecurityUnfinished
@@ -205,7 +208,7 @@
       - !type:WirePanel {}
       steps:
       - material: Steel
-        amount: 2
+        amount: 4
         doAfter: 2
 
     - to: highSecurityUnfinished
@@ -213,7 +216,7 @@
       - !type:WirePanel {}
       steps:
       - material: Plasteel
-        amount: 2
+        amount: 4
         doAfter: 2
 
 ## Medium security level door: a layer of steel plating protects the internal wiring
@@ -226,7 +229,7 @@
     - to: glassAirlock
       completed:
       - !type:GivePrototype
-        prototype: SheetSteel1
+        prototype: PartRodMetal1
         amount: 2
       conditions:
       - !type:WirePanel {}
@@ -240,7 +243,7 @@
       completed:
       - !type:GivePrototype
         prototype: SheetSteel1
-        amount: 2
+        amount: 4
       conditions:
       - !type:WirePanel {}
       - !type:HasTag
@@ -253,7 +256,7 @@
       completed:
       - !type:GivePrototype
         prototype: SheetSteel1
-        amount: 2
+        amount: 4
       conditions:
       - !type:WirePanel {}
       - !type:HasTag
@@ -293,6 +296,9 @@
       completed:
       - !type:GivePrototype
         prototype: SheetPlasteel1
+        amount: 4
+      - !type:GivePrototype
+        prototype: PartRodMetal1
         amount: 2
       conditions:
       - !type:WirePanel {}
@@ -319,7 +325,7 @@
       completed:
       - !type:GivePrototype
         prototype: SheetPlasteel1
-        amount: 2
+        amount: 4
       conditions:
       - !type:WirePanel {}
       - !type:HasTag
@@ -352,8 +358,14 @@
       conditions:
       - !type:WirePanel {}
       steps:
-      - material: MetalRod
+      - material: Steel
+        amount: 3
+        doAfter: 1
+      - material: Plasteel
         amount: 2
+        doAfter: 1
+      - material: MetalRod
+        amount: 4
         doAfter: 1
 
 ## Max security level door: an electric grill is added
@@ -367,8 +379,14 @@
       completed:
       - !type:AttemptElectrocute
       - !type:GivePrototype
-        prototype: PartRodMetal1
+        prototype: SheetSteel1
+        amount: 3
+      - !type:GivePrototype
+        prototype: SheetPlasteel1
         amount: 2
+      - !type:GivePrototype
+        prototype: PartRodMetal1
+        amount: 4
       conditions:
       - !type:WirePanel {}
       steps:
@@ -379,6 +397,9 @@
       conditions:
       - !type:WirePanel {}
       steps:
+      - material: Steel
+        amount: 2
+        doAfter: 2
       - material: Plasteel
         amount: 2
         doAfter: 2
@@ -392,6 +413,9 @@
     edges:
     - to: maxSecurity
       completed:
+      - !type:GivePrototype
+        prototype: SheetSteel1
+        amount: 2
       - !type:GivePrototype
         prototype: SheetPlasteel1
         amount: 2
@@ -420,4 +444,3 @@
       steps:
       - tool: Welding
         doAfter: 15
-

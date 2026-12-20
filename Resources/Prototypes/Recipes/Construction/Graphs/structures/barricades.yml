@@ -32,8 +32,8 @@
               southRotation: true
           steps:
             - material: WoodPlank
-              amount: 2
-              doAfter: 2
+              amount: 4
+              doAfter: 10
     - node: woodWall
       entity: WallWood
       edges:
@@ -41,7 +41,7 @@
         completed:
         - !type:GivePrototype
           prototype: MaterialWoodPlank1
-          amount: 2
+          amount: 4
         steps:
         - tool: Prying
           doAfter: 10
@@ -55,7 +55,7 @@
         - to: barricadefull
           steps:
             - material: WoodPlank
-              amount: 4
+              amount: 6
               doAfter: 3
     - node: barricadefull
       entity: BarricadeDirectional
@@ -64,7 +64,7 @@
           completed:
             - !type:SpawnPrototype
               prototype: MaterialWoodPlank1
-              amount: 3 #returns 1 less as one breaks
+              amount: 5 #returns 1 less as one breaks
             - !type:DeleteEntity {}
           conditions:
             - !type:EntityAnchored
@@ -82,7 +82,7 @@
         - to: barricadecover
           steps:
             - material: WoodPlank
-              amount: 2
+              amount: 4
               doAfter: 3
     - node: barricadecover
       entity: BarricadeBlock
@@ -91,11 +91,11 @@
           completed:
             - !type:SpawnPrototype
               prototype: MaterialWoodPlank1
-              amount: 2 #returns 1 less as one breaks
+              amount: 4 #returns 1 less as one breaks
             - !type:DeleteEntity { }
           conditions:
             - !type:EntityAnchored
               anchored: true
           steps:
             - tool: Prying
-              doAfter: 2
+              doAfter: 4

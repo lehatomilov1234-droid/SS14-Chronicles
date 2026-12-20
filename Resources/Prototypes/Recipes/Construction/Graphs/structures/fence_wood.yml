@@ -7,52 +7,52 @@
         - to: straight
           steps:
             - material: WoodPlank
-              amount: 2
+              amount: 4
               doAfter: 2.0
         - to: end
           steps:
             - material: WoodPlank
-              amount: 2
+              amount: 4
               doAfter: 2.0
         - to: corner
           steps:
             - material: WoodPlank
-              amount: 2
+              amount: 4
               doAfter: 2.0
         - to: tjunction
           steps:
             - material: WoodPlank
-              amount: 2
+              amount: 4
               doAfter: 2.0
         - to: gate
           steps:
             - material: WoodPlank
-              amount: 2
+              amount: 4
               doAfter: 2.0
         - to: straight_small
           steps:
             - material: WoodPlank
-              amount: 2
+              amount: 4
               doAfter: 2.0
         - to: end_small
           steps:
             - material: WoodPlank
-              amount: 2
+              amount: 4
               doAfter: 2.0
         - to: corner_small
           steps:
             - material: WoodPlank
-              amount: 2
+              amount: 4
               doAfter: 2.0
         - to: tjunction_small
           steps:
             - material: WoodPlank
-              amount: 2
+              amount: 4
               doAfter: 2.0
         - to: gate_small
           steps:
             - material: WoodPlank
-              amount: 2
+              amount: 4
               doAfter: 2.0
     - node: straight
       entity: FenceWoodHighStraight
@@ -64,7 +64,7 @@
           completed:
             - !type:SpawnPrototype
               prototype: MaterialWoodPlank1
-              amount: 2
+              amount: 4
             - !type:DeleteEntity {}
     - node: end
       entity: FenceWoodHighEnd
@@ -76,7 +76,7 @@
           completed:
             - !type:SpawnPrototype
               prototype: MaterialWoodPlank1
-              amount: 2
+              amount: 4
             - !type:DeleteEntity {}
     - node: corner
       entity: FenceWoodHighCorner
@@ -88,7 +88,7 @@
           completed:
             - !type:SpawnPrototype
               prototype: MaterialWoodPlank1
-              amount: 2
+              amount: 4
             - !type:DeleteEntity {}
     - node: tjunction
       entity: FenceWoodHighTJunction
@@ -100,7 +100,7 @@
           completed:
             - !type:SpawnPrototype
               prototype: MaterialWoodPlank1
-              amount: 2
+              amount: 4
             - !type:DeleteEntity {}
     - node: gate
       entity: FenceWoodHighGate
@@ -112,7 +112,7 @@
           completed:
             - !type:SpawnPrototype
               prototype: MaterialWoodPlank1
-              amount: 2
+              amount: 4
             - !type:DeleteEntity {}
     - node: straight_small
       entity: FenceWoodSmallStraight
@@ -124,7 +124,7 @@
           completed:
             - !type:SpawnPrototype
               prototype: MaterialWoodPlank1
-              amount: 1
+              amount: 4
             - !type:DeleteEntity {}
     - node: end_small
       entity: FenceWoodSmallEnd
@@ -136,7 +136,7 @@
           completed:
             - !type:SpawnPrototype
               prototype: MaterialWoodPlank1
-              amount: 1
+              amount: 4
             - !type:DeleteEntity {}
     - node: corner_small
       entity: FenceWoodSmallCorner
@@ -148,7 +148,7 @@
           completed:
             - !type:SpawnPrototype
               prototype: MaterialWoodPlank1
-              amount: 1
+              amount: 4
             - !type:DeleteEntity {}
     - node: tjunction_small
       entity: FenceWoodSmallTJunction
@@ -160,7 +160,7 @@
           completed:
             - !type:SpawnPrototype
               prototype: MaterialWoodPlank1
-              amount: 1
+              amount: 4
             - !type:DeleteEntity {}
     - node: gate_small
       entity: FenceWoodSmallGate
@@ -172,5 +172,5 @@
           completed:
             - !type:SpawnPrototype
               prototype: MaterialWoodPlank1
-              amount: 1
+              amount: 4
             - !type:DeleteEntity {}

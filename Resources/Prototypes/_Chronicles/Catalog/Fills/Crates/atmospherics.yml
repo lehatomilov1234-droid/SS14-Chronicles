@@ -1,0 +1,25 @@
+# Chronicles-Atmos-Start
+# Author: Chronicles Dev Team
+# Description: Orbital Gas Collector prototype
+
+- type: entity
+  parent: CrateEngineering
+  id: CrateChroniclesOxygenCartridges
+  name: Ящик регенеративных картриджей
+  description: Содержит 3 сменных химических картриджей для автономных регенераторов кислорода.
+  components:
+    - type: StorageFill
+      contents:
+        - id: ChroniclesOxygenFilterCartridge
+          amount: 3
+
+- type: cargoProduct
+  id: AtmosphericsOxygenCartridges
+  icon:
+    sprite: Objects/Specific/Atmospherics/filter.rsi
+    state: filter
+  product: CrateChroniclesOxygenCartridges
+  cost: 2000
+  category: cargoproduct-category-name-engineering
+  group: market
+# Chronicles-Atmos-End
