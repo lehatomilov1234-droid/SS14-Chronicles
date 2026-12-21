@@ -10,7 +10,7 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 45
+        Piercing: 70
         Structural: 30
 
 - type: entity
@@ -26,7 +26,7 @@
   - type: Projectile
     damage:
       types:
-        Blunt: 10
+        Blunt: 15
   - type: StaminaDamageOnCollide
     damage: 27 # 4 hits to stun
 
@@ -39,8 +39,8 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 10
-        Structural: 6
+        Piercing: 20
+        Structural: 8
 
 - type: entity
   parent: PelletShotgun
@@ -61,8 +61,8 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 7
-        Heat: 3
+        Piercing: 14
+        Heat: 6
   - type: IgnitionSource
     ignited: true
 
@@ -111,8 +111,8 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 3
-        Slash: 3
+        Piercing: 6
+        Slash: 6
 
 - type: entity
   parent: PelletShotgunImprovised
@@ -183,7 +183,7 @@
     deleteOnCollide: false
     damage:
       types:
-        Heat: 5
+        Heat: 10
 
 - type: entity
   parent: BaseBulletUranium
@@ -194,8 +194,8 @@
   - type: Projectile
     damage:
       types:
-        Radiation: 5
-        Piercing: 5
+        Radiation: 10
+        Piercing: 10
 
 - type: entity
   parent: PelletShotgunUranium
@@ -222,7 +222,7 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 25
+        Piercing: 50
 
 - type: entity
   parent: PelletGrapeshot
@@ -251,7 +251,7 @@
     deleteOnCollide: false
     damage:
       types:
-        Slash: 25
+        Slash: 50
 
 - type: entity
   parent: PelletGlass

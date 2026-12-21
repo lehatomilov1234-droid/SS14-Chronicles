@@ -40,7 +40,7 @@
     impactEffect: BulletImpactEffect
     damage:
       types:
-        Piercing: 14
+        Piercing: 28
     soundHit:
       path: /Audio/Weapons/Guns/Hits/bullet_hit.ogg
   - type: TimedDespawn
@@ -58,7 +58,7 @@
   - type: Projectile
     damage:
       types:
-        Blunt: 7 # more damage than a punch.
+        Blunt: 14 # more damage than a punch.
   - type: Fixtures
     fixtures:
       projectile:
@@ -94,8 +94,8 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 10
-        Heat: 4
+        Piercing: 20
+        Heat: 8
   - type: PointLight
     enabled: true
     color: "#ff4300"
@@ -117,7 +117,7 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 11 # 20% decrease
+        Piercing: 22 # 20% decrease
     ignoreResistances: true
 
 - type: entity
@@ -138,4 +138,4 @@
   - type: Projectile
     damage:
       types:
-        Radiation: 11
+        Radiation: 22

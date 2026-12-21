@@ -51,8 +51,8 @@
     impactEffect: BulletImpactEffectNanite
     damage:
       types:
-        Piercing: 10
-        Poison: 5
+        Piercing: 15
+        Poison: 10
     soundHit:
       collection: NaniteBulletImpact
   - type: ComplexProjectileDamage

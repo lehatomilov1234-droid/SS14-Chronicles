@@ -52,8 +52,8 @@
     attackRate: 0.75
     damage:
       types:
-        Blunt: 25 #thwack
-        Structural: 9
+        Blunt: 35 #thwack
+        Structural: 15
     soundHit:
       collection: MetalThud
   - type: Puller

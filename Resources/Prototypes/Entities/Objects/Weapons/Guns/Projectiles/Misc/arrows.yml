@@ -40,7 +40,7 @@
     onlyCollideWhenShot: true
     damage:
       types:
-        Piercing: 25
+        Piercing: 50
   - type: RefillableSolution # This is sus. You can't really just run an arrowhead under a sink faucet.
     solution: melee
   - type: InjectableSolution
@@ -74,7 +74,7 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 35
+        Piercing: 70
 
 - type: entity
   parent: BaseArrow
@@ -97,7 +97,7 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 25
+        Piercing: 50
   - type: Construction
     graph: ImprovisedArrow
     node: ImprovisedArrow
@@ -123,7 +123,7 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 30
+        Piercing: 60
   - type: Construction
     graph: ImprovisedArrowPlasma
     node: ImprovisedArrowPlasma
@@ -149,8 +149,8 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 25
-        Radiation: 5
+        Piercing: 50
+        Radiation: 10
   - type: Construction
     graph: ImprovisedArrowUranium
     node: ImprovisedArrowUranium
@@ -176,7 +176,7 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 30
+        Piercing: 60
   - type: Construction
     graph: ImprovisedArrowCarp
     node: ImprovisedArrowCarp

@@ -27,7 +27,7 @@
     attackRate: 1
     damage:
       types:
-        Slash: 3.5
+        Slash: 8
   - type: Item
     sprite: Objects/Materials/Shards/shard.rsi
     size: Tiny
@@ -52,7 +52,7 @@
   - type: DamageOtherOnHit
     damage:
       types:
-        Slash: 2
+        Slash: 3
   - type: Tag
     tags:
     - Trash
@@ -72,7 +72,7 @@
     targetUser: true
     damage:
       types:
-        Piercing: 5
+        Piercing: 7
   - type: DeleteOnTrigger
   - type: StaticPrice
     price: 0
@@ -94,7 +94,7 @@
   - type: DamageOnTrigger
     damage:
       types:
-        Piercing: 4.5
+        Piercing: 7
   - type: Tag
     tags:
       - GlassShard
@@ -120,7 +120,7 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 4.5
+        Slash: 7
   - type: ToolRefinable
     refineResult:
     - id: SheetGlass1
@@ -132,7 +132,7 @@
   - type: DamageOnTrigger
     damage:
       types:
-        Piercing: 5.5
+        Piercing: 9
   - type: Tag
     tags:
       - ReinforcedGlassShard
@@ -161,7 +161,7 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 5.5
+        Slash: 8
   - type: ToolRefinable
     refineResult:
     - id: SheetGlass1
@@ -173,7 +173,7 @@
   - type: DamageOnTrigger
     damage:
       types:
-        Piercing: 6.5
+        Piercing: 10
   - type: Tag
     tags:
       - PlasmaGlassShard
@@ -200,8 +200,8 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 4.5
-        Radiation: 2
+        Slash: 6
+        Radiation: 3
   - type: ToolRefinable
     refineResult:
     - id: SheetGlass1
@@ -213,8 +213,8 @@
   - type: DamageOnTrigger
     damage:
       types:
-        Piercing: 5
-        Radiation: 2.5
+        Piercing: 6
+        Radiation: 4
   - type: Tag
     tags:
       - UraniumGlassShard

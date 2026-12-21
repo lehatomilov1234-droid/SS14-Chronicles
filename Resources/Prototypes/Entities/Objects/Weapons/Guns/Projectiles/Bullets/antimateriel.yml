@@ -7,7 +7,7 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 75
+        Piercing: 125
         Structural: 100
     penetrationThreshold: 601
     penetrationDamageTypeRequirement:

@@ -53,7 +53,7 @@
   - type: HitscanBasicDamage
     damage:
       types:
-        Heat: 7
+        Heat: 14
 
 - type: entity
   parent: LaserHitscanBase
@@ -82,7 +82,7 @@
   - type: HitscanBasicDamage
     damage:
       types:
-        Heat: 14
+        Heat: 28
 
 - type: entity
   parent: LaserHitscanBase
@@ -93,7 +93,7 @@
   - type: HitscanBasicDamage
     damage:
       types:
-        Heat: 10
+        Heat: 20
   - type: HitscanBasicVisuals
     muzzleFlash:
       sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
@@ -114,7 +114,7 @@
   - type: HitscanBasicDamage
     damage:
       types:
-        Heat: 17
+        Heat: 34
 
 - type: entity
   parent: LaserHitscanBase
@@ -125,7 +125,7 @@
   - type: HitscanBasicDamage
     damage:
       types:
-        Heat: 17
+        Heat: 34
   - type: HitscanBasicVisuals
     muzzleFlash:
       sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
@@ -146,7 +146,7 @@
   - type: HitscanBasicDamage
     damage:
       types:
-        Heat: 28
+        Heat: 56
   - type: HitscanBasicVisuals
     muzzleFlash:
       sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
@@ -167,7 +167,7 @@
   - type: HitscanBasicDamage
     damage:
       types:
-        Heat: 12
+        Heat: 24
   - type: HitscanBasicVisuals
     muzzleFlash:
       sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
@@ -190,7 +190,7 @@
   - type: HitscanBasicDamage
     damage:
       types:
-        Heat: 25
+        Heat: 50
   - type: HitscanBasicVisuals
     muzzleFlash:
       sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
@@ -222,8 +222,8 @@
   - type: HitscanBasicDamage
     damage:
       types:
-        Heat: 10
-        Radiation: 10
+        Heat: 20
+        Radiation: 20
   - type: HitscanBasicVisuals
     muzzleFlash:
       sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
@@ -244,7 +244,7 @@
   - type: HitscanBasicDamage
     damage:
       types:
-        Heat: 35
+        Heat: 70
   - type: HitscanBasicVisuals
     muzzleFlash:
       sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
@@ -267,8 +267,8 @@
   - type: HitscanBasicDamage
     damage:
       types:
-        Heat: 45
-        Structural: 12
+        Heat: 90
+        Structural: 30
   - type: HitscanBasicVisuals
     muzzleFlash:
       sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi

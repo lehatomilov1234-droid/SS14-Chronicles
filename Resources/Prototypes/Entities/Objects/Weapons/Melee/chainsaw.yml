@@ -21,8 +21,8 @@
     attackRate: 4
     damage:
       types:
-        Slash: 2
-        Blunt: 2
+        Slash: 4
+        Blunt: 4
     soundHit:
       path: /Audio/Weapons/chainsaw_rev.ogg
       params:
@@ -30,7 +30,8 @@
   - type: IncreaseDamageOnWield
     damage:
       types:
-        Slash: 4
+        Slash: 6
+        Structural: 6
   - type: Item
     size: Large
     shape:

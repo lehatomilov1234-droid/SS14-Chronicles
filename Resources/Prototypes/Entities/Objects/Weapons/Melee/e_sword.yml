@@ -42,15 +42,15 @@
         variation: 0.125
     activatedDamage:
       types:
-        Slash: 15
-        Heat: 15
-        Structural: 12
+        Slash: 20
+        Heat: 20
+        Structural: 10
   - type: MeleeWeapon
     wideAnimationRotation: -135
     attackRate: 1
     damage:
       types:
-        Blunt: 4.5
+        Blunt: 7
   - type: Item
     size: Small
   - type: UseDelay
@@ -120,8 +120,10 @@
         variation: 0.250
     activatedDamage:
         types:
-            Slash: 10
-            Heat: 10
+            Slash: 25
+            Heat: 25
+            Structural: 15
+
     deactivatedSecret: true
   - type: ItemToggleActiveSound
     activeSound:
@@ -192,8 +194,9 @@
         variation: 0.250
     activatedDamage:
       types:
-        Slash: 10
-        Heat: 10
+        Slash: 15
+        Heat: 15
+        Structural: 5
     deactivatedSecret: true
   # Corvax-Contraband: activation must not re-add the removed legality marker.
   - type: ComponentToggler
@@ -272,8 +275,8 @@
   - type: ItemToggleMeleeWeapon
     activatedDamage:
         types:
-            Slash: 10
-            Heat: 12
+            Slash: 20
+            Heat: 24
     deactivatedSecret: true
   - type: Sprite
     sprite: Objects/Weapons/Melee/e_cutlass.rsi
@@ -313,8 +316,9 @@
         variation: 0.250
     activatedDamage:
         types:
-            Slash: 12
-            Heat: 12
+            Slash: 28
+            Heat: 28
+            Structural: 15
   - type: ItemToggleActiveSound
     activeSound:
       path: /Audio/Weapons/ebladehum.ogg
@@ -337,7 +341,7 @@
     angle: 100
     damage:
       types:
-        Blunt: 4.5
+        Blunt: 8
   - type: Sprite
     sprite: Objects/Weapons/Melee/e_sword_double.rsi
     layers:
@@ -368,7 +372,7 @@
     range: 2.0
     damage:
       types:
-        Blunt: 4.5
+        Blunt: 8
   - type: ItemToggleMeleeWeapon
     activatedSoundOnSwing:
       path: /Audio/Weapons/eblademiss.ogg
@@ -377,8 +381,9 @@
         variation: 0.250
     activatedDamage:
       types:
-        Slash: 20
-        Heat: 20
+        Slash: 24
+        Heat: 24
+        Structural: 15
   - type: MeleeRequiresWield
   - type: HeldSpeedModifier #slowdown is what balances this compared to a dsword
     walkModifier: 0.6

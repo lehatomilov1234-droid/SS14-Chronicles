@@ -56,7 +56,7 @@
     impactEffect: BulletImpactEffectOrangeDisabler
     damage:
       types:
-        Heat: 28
+        Heat: 46
 
 - type: entity
   parent: BulletEnergyTurretBase

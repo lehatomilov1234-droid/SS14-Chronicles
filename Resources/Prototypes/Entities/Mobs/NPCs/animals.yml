@@ -63,12 +63,12 @@
     animation: WeaponArcBite
     damage:
       types:
-        Piercing: 5
+        Piercing: 10
   - type: MobThresholds
     thresholds:
       0: Alive
-      30: Critical
-      60: Dead
+      90: Critical
+      150: Dead
   - type: Destructible
     thresholds:
     - trigger:
@@ -249,7 +249,7 @@
       collection: Punch
     damage:
       types:
-        Blunt: 20
+        Blunt: 25
     animation: WeaponArcFist
   - type: NPCRetaliation
   - type: FactionException
@@ -752,7 +752,7 @@
     animation: WeaponArcBite
     damage:
       types:
-        Piercing: 5
+        Piercing: 8
   - type: Item
     size: Normal
     sprite: Mobs/Animals/grenadepenguin.rsi
@@ -1157,8 +1157,8 @@
     animation: WeaponArcBite
     damage:
       types:
-        Piercing: 5
-        Slash: 5
+        Piercing: 10
+        Slash: 7
   - type: InputMover
   - type: MobMover
   - type: HTN
@@ -1279,7 +1279,7 @@
       path: /Audio/Effects/bite.ogg
     damage:
       types:
-        Piercing: 5
+        Piercing: 8
   - type: Grammar
     attributes:
       gender: epicene
@@ -1360,9 +1360,9 @@
       path: /Audio/Effects/bite.ogg
     damage:
       types:
-        Slash: 6
-        Piercing: 6
-        Structural: 6 # Secondary breaching
+        Slash: 8
+        Piercing: 8
+        Structural: 8 # Secondary breaching
 
 - type: entity
   name: space cat
@@ -1453,7 +1453,7 @@
   - type: MeleeWeapon
     damage:
       types:
-        Piercing: 3
+        Piercing: 6
   - type: MobThresholds
     thresholds:
       0: Alive
@@ -1712,7 +1712,7 @@
   - type: MeleeWeapon
     damage:
       types:
-        Piercing: 22
+        Piercing: 28
     animation: WeaponArcFist
   - type: NPCRetaliation
   - type: FactionException
@@ -1733,7 +1733,7 @@
   - type: MeleeWeapon
     damage:
       types:
-        Blunt: 15
+        Blunt: 20
     animation: WeaponArcFist
   - type: Sprite
     drawdepth: Mobs

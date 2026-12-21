@@ -39,7 +39,7 @@
   - type: Projectile
     damage:
       types:
-        Heat: 5
+        Heat: 10
   - type: TimedDespawn
     lifetime: 3
   - type: Reflective
@@ -145,7 +145,7 @@
     impactEffect: BulletImpactEffectKinetic
     damage:
       types:
-        Heat: 20
+        Heat: 40
 
 - type: entity
   parent: AnomalousParticleDelta
