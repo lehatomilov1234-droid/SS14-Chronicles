@@ -1,15 +1,15 @@
 - type: entity
-  categories: [ HideSpawnMenu ]
   parent: BaseBullet
   id: BulletAntiMateriel
+  categories: [ HideSpawnMenu ]
   name: bullet (.60 anti-materiel)
   components:
   - type: Projectile
     damage:
       types:
-        Piercing: 125
-        Structural: 300
-    penetrationThreshold: 360
+        Piercing: 75
+        Structural: 100
+    penetrationThreshold: 601
     penetrationDamageTypeRequirement:
     - Structural
   - type: StaminaDamageOnCollide

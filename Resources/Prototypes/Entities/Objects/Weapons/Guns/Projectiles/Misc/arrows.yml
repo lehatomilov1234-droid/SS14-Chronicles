@@ -1,12 +1,12 @@
 - type: entity
-  parent: BaseItem
-  id: BaseArrow
   abstract: true
+  parent: [ BaseItem, SolutionDart ]
+  id: BaseArrow
   components:
-  - type: Item
-    size: Small
   - type: Sprite
     sprite: Objects/Weapons/Guns/Projectiles/arrows.rsi
+  - type: Item
+    size: Small
   - type: Fixtures
     fixtures:
       fix1:
@@ -40,25 +40,20 @@
     onlyCollideWhenShot: true
     damage:
       types:
-        Piercing: 40
-  - type: SolutionContainerManager
-    solutions:
-      ammo:
-        maxVol: 2
+        Piercing: 25
   - type: RefillableSolution # This is sus. You can't really just run an arrowhead under a sink faucet.
-    solution: ammo
+    solution: melee
   - type: InjectableSolution
-    solution: ammo
+    solution: melee
   - type: SolutionInjectOnEmbed
     transferAmount: 2
-    solution: ammo
+    solution: melee
   - type: SolutionTransfer
     maxTransferAmount: 2
   - type: Appearance
   - type: SolutionContainerVisuals
     maxFillLevels: 1
     fillBaseName: solution
-
 
 - type: entity
   parent: BaseArrow
@@ -74,12 +69,12 @@
       color: brown
     - state: tip
     - state: solution1
-      map: ["enum.SolutionContainerLayers.Fill"]
+      map: [ "enum.SolutionContainerLayers.Fill" ]
       visible: false
   - type: Projectile
     damage:
       types:
-        Piercing: 40
+        Piercing: 35
 
 - type: entity
   parent: BaseArrow
@@ -97,12 +92,12 @@
     - state: tip
       color: lightblue
     - state: solution1
-      map: ["enum.SolutionContainerLayers.Fill"]
+      map: [ "enum.SolutionContainerLayers.Fill" ]
       visible: false
   - type: Projectile
     damage:
       types:
-        Piercing: 40
+        Piercing: 25
   - type: Construction
     graph: ImprovisedArrow
     node: ImprovisedArrow
@@ -123,12 +118,12 @@
     - state: tip
       color: purple
     - state: solution1
-      map: ["enum.SolutionContainerLayers.Fill"]
+      map: [ "enum.SolutionContainerLayers.Fill" ]
       visible: false
   - type: Projectile
     damage:
       types:
-        Piercing: 45
+        Piercing: 30
   - type: Construction
     graph: ImprovisedArrowPlasma
     node: ImprovisedArrowPlasma
@@ -149,13 +144,13 @@
     - state: tip
       color: green
     - state: solution1
-      map: ["enum.SolutionContainerLayers.Fill"]
+      map: [ "enum.SolutionContainerLayers.Fill" ]
       visible: false
   - type: Projectile
     damage:
       types:
-        Piercing: 45
-        Radiation: 10
+        Piercing: 25
+        Radiation: 5
   - type: Construction
     graph: ImprovisedArrowUranium
     node: ImprovisedArrowUranium
@@ -176,12 +171,12 @@
     - state: tip
       color: white
     - state: solution1
-      map: ["enum.SolutionContainerLayers.Fill"]
+      map: [ "enum.SolutionContainerLayers.Fill" ]
       visible: false
   - type: Projectile
     damage:
       types:
-        Piercing: 45
+        Piercing: 30
   - type: Construction
     graph: ImprovisedArrowCarp
     node: ImprovisedArrowCarp
@@ -202,7 +197,7 @@
     - state: tip
       color: brown
     - state: solution1
-      map: ["enum.SolutionContainerLayers.Fill"]
+      map: [ "enum.SolutionContainerLayers.Fill" ]
       visible: false
   - type: Projectile
     damage:

@@ -110,7 +110,7 @@
   - type: MeleeWeapon
     damage:
       types:
-        Heat: 15
+        Heat: 10
     animation: WeaponArcFist
   - type: StaminaDamageOnHit
     damage: 16
@@ -140,7 +140,7 @@
   - type: MeleeWeapon
     damage:
       types:
-        Heat: 12
+        Heat: 6
 
 - type: entity
   id: MobLuminousEntity
@@ -167,7 +167,7 @@
   - type: MeleeWeapon
     damage:
       types:
-        Heat: 10
+        Heat: 5
   - type: BatteryAmmoProvider
     proto: RedLaser
     fireCost: 140

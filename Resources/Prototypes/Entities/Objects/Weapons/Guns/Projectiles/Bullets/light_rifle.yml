@@ -7,7 +7,7 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 38
+        Piercing: 19
 
 - type: entity
   parent: BaseBulletPractice
@@ -18,7 +18,7 @@
   - type: Projectile
     damage:
       types:
-        Blunt: 4
+        Blunt: 2
 
 - type: entity
   parent: BaseBulletIncendiary
@@ -29,8 +29,8 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 28
-        Heat: 10
+        Piercing: 14
+        Heat: 5
 
 - type: entity
   parent: BaseBulletUranium
@@ -41,5 +41,5 @@
   - type: Projectile
     damage:
       types:
-        Radiation: 18
-        Piercing: 20
+        Radiation: 9
+        Piercing: 10

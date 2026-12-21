@@ -11,16 +11,16 @@
     wideAnimationRotation: -135
     damage:
       types:
-        Blunt: 20
-        Structural: 20
+        Blunt: 10
+        Structural: 6
     soundHit:
       collection: MetalThud
   - type: Wieldable
   - type: IncreaseDamageOnWield
     damage:
       types:
-        Blunt: 20
-        Structural: 20
+        Blunt: 10
+        Structural: 6
   - type: Item
     size: Large
 
@@ -48,8 +48,8 @@
     wideAnimationRotation: -135
     damage:
       types:
-        Blunt: 10
-        Structural: 10
+        Blunt: 5
+        Structural: 5
     soundHit:
       path: /Audio/Effects/tesla_consume.ogg
       params:
@@ -57,15 +57,19 @@
   - type: IncreaseDamageOnWield
     damage:
       types:
-        Blunt: 40
-        Structural: 40
+        Blunt: 20
+        Structural: 55 # The mighty muscle wizard shatters windows in a single blow
   - type: DamageOtherOnHit
     damage:
       types:
-        Blunt: 30
-        Structural: 30
+        Blunt: 15
+        Structural: 45
   - type: Item
     size: Ginormous
+    shape:
+    - 0,0,3,1
+    - 1,2,2,5
+    storedRotation: -45
 
 - type: entity
   id: SingularityHammer
@@ -94,8 +98,7 @@
     wideAnimationRotation: -135
     damage:
       types:
-        Blunt: 10
-        Structural: 10
+        Blunt: 5
     soundHit:
       path: /Audio/Effects/radpulse5.ogg
       params:
@@ -103,7 +106,10 @@
   - type: IncreaseDamageOnWield
     damage:
       types:
-        Blunt: 30
-        Structural: 25
+        Blunt: 15
   - type: Item
     size: Ginormous
+    shape:
+    - 0,0,3,1
+    - 1,2,2,5
+    storedRotation: -45

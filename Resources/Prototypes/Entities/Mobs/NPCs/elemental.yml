@@ -60,7 +60,7 @@
       path: /Audio/Weapons/Xeno/alien_claw_flesh3.ogg
     damage:
       types:
-        Blunt: 12
+        Blunt: 6
   - type: MovementSpeedModifier
     baseWalkSpeed : 2
     baseSprintSpeed : 2.5
@@ -106,7 +106,7 @@
   - type: MeleeWeapon
     damage:
       types:
-        Blunt: 12
+        Blunt: 5
   - type: MovementSpeedModifier
     baseWalkSpeed : 1.5
     baseSprintSpeed : 2
@@ -138,7 +138,7 @@
   - type: MeleeWeapon
     damage:
       types:
-        Blunt: 8
+        Blunt: 2.5
   - type: MovementSpeedModifier
     baseWalkSpeed : 1.0
     baseSprintSpeed : 1.5
@@ -249,7 +249,7 @@
   - type: MeleeWeapon
     damage:
       types:
-        Blunt: 6
+        Blunt: 3
 
 - type: entity
   parent: MobOreCrab
@@ -262,7 +262,7 @@
   - type: MeleeWeapon
     damage:
       types:
-        Blunt: 12
+        Blunt: 5
   - type: Destructible
     thresholds:
     - trigger:
@@ -291,7 +291,7 @@
   - type: MeleeWeapon
     damage:
       types:
-        Blunt: 12
+        Blunt: 5
   - type: Destructible
     thresholds:
     - trigger:
@@ -361,7 +361,7 @@
     animation: WeaponArcBite
     damage:
       types:
-        Slash: 16
+        Slash: 8
   - type: MeleeChemicalInjector
     solution: bloodstream
     transferAmount: 5

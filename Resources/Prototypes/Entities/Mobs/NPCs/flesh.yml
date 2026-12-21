@@ -39,7 +39,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      100: Dead
+      75: Dead
   - type: Stamina
     baseCritThreshold: 50
     animationThreshold: 25
@@ -59,7 +59,7 @@
     animation: WeaponArcClaw
     damage:
       types:
-        Slash: 12
+        Slash: 6
   - type: ReplacementAccent
     accent: genericAggressive
 
@@ -86,7 +86,7 @@
     animation: WeaponArcClaw
     damage:
       types:
-        Slash: 16
+        Slash: 8
 
 - type: entity
   parent: BaseMobFlesh
@@ -107,7 +107,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      150: Dead
+      50: Dead
   - type: MeleeWeapon
     soundHit:
         path: /Audio/Weapons/Xeno/alien_claw_flesh3.ogg
@@ -115,7 +115,7 @@
     animation: WeaponArcClaw
     damage:
       types:
-        Slash: 16
+        Slash: 8
 
 - type: entity
   parent: BaseMobFlesh
@@ -136,7 +136,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      60: Dead
+      30: Dead
   - type: MovementSpeedModifier
     baseWalkSpeed: 2
     baseSprintSpeed: 2.5
@@ -160,7 +160,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      60: Dead
+      30: Dead
   - type: MovementSpeedModifier
     baseWalkSpeed: 2
     baseSprintSpeed: 2.5
@@ -190,7 +190,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      200: Dead
+      100: Dead
   - type: MovementSpeedModifier
     baseWalkSpeed: 1.5
     baseSprintSpeed: 2.5
@@ -201,7 +201,7 @@
     animation: WeaponArcClaw
     damage:
       types:
-        Blunt: 20
+        Blunt: 10
 
 - type: entity
   parent: [ SimpleSpaceMobBase, MobCombat, BaseSlicingRefinableButchering, BaseMobDestructible ]
@@ -240,7 +240,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      100: Dead
+      75: Dead
   - type: Stamina
     baseCritThreshold: 50
     animationThreshold: 25
@@ -260,7 +260,7 @@
     animation: WeaponArcClaw
     damage:
       types:
-        Slash: 12
+        Slash: 6
   - type: ReplacementAccent
     accent: genericAggressive
   - type: SalvageMobRestrictions
@@ -288,7 +288,7 @@
     animation: WeaponArcClaw
     damage:
       types:
-        Slash: 16
+        Slash: 8
 
 - type: entity
   parent: BaseMobFleshSalvage
@@ -309,7 +309,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      150: Dead
+      50: Dead
   - type: MeleeWeapon
     soundHit:
         path: /Audio/Weapons/Xeno/alien_claw_flesh3.ogg
@@ -317,7 +317,7 @@
     animation: WeaponArcClaw
     damage:
       types:
-        Slash: 16
+        Slash: 8
 
 - type: entity
   parent: BaseMobFleshSalvage
@@ -338,7 +338,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      60: Dead
+      30: Dead
   - type: MovementSpeedModifier
     baseWalkSpeed: 2
     baseSprintSpeed: 2.5
@@ -362,7 +362,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      60: Dead
+      30: Dead
   - type: MovementSpeedModifier
     baseWalkSpeed: 2
     baseSprintSpeed: 2.5

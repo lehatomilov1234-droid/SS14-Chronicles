@@ -1,10 +1,15 @@
 - type: entity
   abstract: true
-  parent: BaseItem
+  parent: [SolutionCryo, SolutionCompositeNormalStackable, BaseItem, BaseItemDestructible]
   id: ShardBase
   description: It's a shard of some unknown material.
   components:
-  - type: Sharp
+  - type: Appearance
+  - type: Extractable
+    grindableSolutionName: composite
+  - type: Tool
+    qualities:
+    - Slicing
   - type: Execution
     doAfterDuration: 4.0
   - type: Sprite
@@ -22,7 +27,7 @@
     attackRate: 1
     damage:
       types:
-        Slash: 5
+        Slash: 3.5
   - type: Item
     sprite: Objects/Materials/Shards/shard.rsi
     size: Tiny
@@ -47,22 +52,13 @@
   - type: DamageOtherOnHit
     damage:
       types:
-        Slash: 3
+        Slash: 2
   - type: Tag
     tags:
     - Trash
   - type: SpaceGarbage
   - type: Damageable
-    damageContainer: Inorganic
     damageModifierSet: Glass
-  - type: Destructible
-    thresholds:
-    - trigger:
-        !type:DamageTrigger
-        damage: 100
-      behaviors:
-      - !type:DoActsBehavior
-        acts: [ "Destruction" ]
   - type: StepTrigger
     intersectRatio: 0.2
   - type: PreventableStepTrigger
@@ -76,7 +72,7 @@
     targetUser: true
     damage:
       types:
-        Piercing: 7
+        Piercing: 5
   - type: DeleteOnTrigger
   - type: StaticPrice
     price: 0
@@ -92,22 +88,23 @@
   - type: ToolRefinable
     refineResult:
     - id: SheetGlass1
+  - type: PhysicalComposition
+    materialComposition:
+      Glass: 50
   - type: DamageOnTrigger
     damage:
       types:
-        Piercing: 7
+        Piercing: 4.5
   - type: Tag
     tags:
       - GlassShard
       - Trash
-  - type: Extractable
-    grindableSolutionName: shardglass
-  - type: SolutionContainerManager
-    solutions:
-      shardglass:
-        reagents:
-        - ReagentId: Silicon
-          Quantity: 5 #Half of the value of regular glass. TECHNICALLY, welding a single shard of glass gives you the full thing back with just 1 sheet, but that is stupid so I am making it half.
+  - type: Solution
+    solution:
+      maxVol: 5
+      reagents:
+      - ReagentId: Silicon
+        Quantity: 5 #Half of the value of regular glass. TECHNICALLY, welding a single shard of glass gives you the full thing back with just 1 sheet, but that is stupid so I am making it half.
   - type: Construction
     graph: ShivConstruct
     node: start
@@ -123,27 +120,32 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 7
+        Slash: 4.5
   - type: ToolRefinable
     refineResult:
     - id: SheetGlass1
     - id: PartRodMetal1
+  - type: PhysicalComposition
+    materialComposition:
+      Glass: 50
+      Steel: 25
   - type: DamageOnTrigger
     damage:
       types:
-        Piercing: 9
+        Piercing: 5.5
   - type: Tag
     tags:
       - ReinforcedGlassShard
       - Trash
-  - type: Extractable
-    grindableSolutionName: shardrglass
-  - type: SolutionContainerManager
-    solutions:
-      shardrglass:
-        reagents:
-        - ReagentId: Silicon
-          Quantity: 5 #I don't care enough to divide all of the reinforced glass materials by 2 because reinforced glass shards are due for removal anyways.
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Silicon
+        Quantity: 5
+      - ReagentId: Iron
+        Quantity: 2.25
+      - ReagentId: Carbon
+        Quantity: 0.25
   - type: Construction
     graph: ReinforcedShivConstruct
     node: start
@@ -159,29 +161,30 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 8
+        Slash: 5.5
   - type: ToolRefinable
     refineResult:
     - id: SheetGlass1
     - id: SheetPlasma1
+  - type: PhysicalComposition
+    materialComposition:
+      Glass: 50
+      Plasma: 50
   - type: DamageOnTrigger
     damage:
       types:
-        Piercing: 10
+        Piercing: 6.5
   - type: Tag
     tags:
       - PlasmaGlassShard
       - Trash
-  - type: Extractable
-    grindableSolutionName: shardpglass
-  - type: SolutionContainerManager
-    solutions:
-      shardpglass:
-        reagents:
-        - ReagentId: Silicon
-          Quantity: 5
-        - ReagentId: Plasma
-          Quantity: 5
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Silicon
+        Quantity: 5
+      - ReagentId: Plasma
+        Quantity: 5
   - type: Construction
     graph: PlasmaShivConstruct
     node: start
@@ -197,31 +200,32 @@
   - type: MeleeWeapon
     damage:
       types:
-        Slash: 6
-        Radiation: 3
+        Slash: 4.5
+        Radiation: 2
   - type: ToolRefinable
     refineResult:
     - id: SheetGlass1
     - id: SheetUranium1
+  - type: PhysicalComposition
+    materialComposition:
+      Glass: 50
+      Uranium: 50
   - type: DamageOnTrigger
     damage:
       types:
-        Piercing: 6
-        Radiation: 4
+        Piercing: 5
+        Radiation: 2.5
   - type: Tag
     tags:
       - UraniumGlassShard
       - Trash
-  - type: Extractable
-    grindableSolutionName: sharduglass
-  - type: SolutionContainerManager
-    solutions:
-      sharduglass:
-        reagents:
-        - ReagentId: Silicon
-          Quantity: 5
-        - ReagentId: Uranium
-          Quantity: 5
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Silicon
+        Quantity: 5
+      - ReagentId: Uranium
+        Quantity: 5
   - type: Construction
     graph: UraniumShivConstruct
     node: start
@@ -238,19 +242,18 @@
     refineResult:
     - id: SheetGlass1
     - id: SheetBrass1
+  - type: PhysicalComposition
+    materialComposition:
+      Glass: 50
+      Brass: 50
   - type: DamageOnTrigger
     damage:
       types:
-        Piercing: 8
-  - type: Extractable
-    grindableSolutionName: shardcglass
-  - type: SolutionContainerManager
-    solutions:
-      shardcglass:
-        reagents:
-        - ReagentId: Silicon
-          Quantity: 5
-        - ReagentId: Zinc
-          Quantity: 1.65
-        - ReagentId: Copper
-          Quantity: 3.35
+        Piercing: 5
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Silicon
+        Quantity: 5
+      - ReagentId: Brass
+        Quantity: 5

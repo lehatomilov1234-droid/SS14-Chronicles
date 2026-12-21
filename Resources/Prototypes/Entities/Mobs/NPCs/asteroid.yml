@@ -53,7 +53,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      200: Dead
+      150: Dead
   - type: MeleeWeapon
     soundHit:
       path: "/Audio/Weapons/smash.ogg"
@@ -62,7 +62,7 @@
     animation: WeaponArcPunch
     damage:
       types:
-        Slash: 20
+        Slash: 10
         Piercing: 10
   - type: NpcFactionMember
     factions:
@@ -215,7 +215,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      100: Dead
+      75: Dead
   - type: MeleeWeapon
     damage:
       types:
@@ -380,7 +380,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      90: Dead
+      45: Dead
   - type: MeleeWeapon
     angle: 0
     animation: WeaponArcBite
@@ -388,7 +388,7 @@
       path: /Audio/Effects/bite.ogg
     damage:
       types:
-        Slash: 14
+        Slash: 7
         Piercing: 5
   - type: Gun
     fireRate: 0.75
