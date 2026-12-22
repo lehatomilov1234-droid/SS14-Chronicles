@@ -1,0 +1,72 @@
+- type: Tag
+  id: PowerCellMicro
+
+- type: Tag
+  id: PowerCellButton
+
+- type: Tag
+  id: PowerCellAA
+
+- type: entity
+  parent: BaseItem
+  id: PowerCellButton
+  name: Миниатюрная батарейка-таблетка
+  description: Сверхкомпактный одноразовый элемент питания.
+  components:
+  - type: Item
+    size: Tiny
+    storedRotation: -90
+  - type: Sprite
+    sprite: Objects/Power/power_cells.rsi
+    layers:
+    - state: small
+    - state: o2
+      shader: unshaded
+  - type: Battery
+    maxCharge: 1
+    startingCharge: 5
+    pricePerJoule: 0.15
+    canRecharge: false
+  - type: PowerCell
+  - type: Extractable
+    juiceSolution:
+      reagents:
+      - ReagentId: Zinc
+        Quantity: 1
+  - type: Tag
+    tags:
+    - PowerCell
+    - PowerCellMicro
+    - PowerCellButton
+
+- type: entity
+  parent: BaseItem
+  id: PowerCellAA
+  name: пальчиковая батарейка
+  description: Одноразовая бытовая батарейка размера АА.
+  components:
+  - type: Item
+    size: Tiny
+    storedRotation: -90
+  - type: Sprite
+    sprite: Objects/Power/power_cells.rsi
+    layers:
+    - state: small
+    - state: o2
+      shader: unshaded
+  - type: Battery
+    maxCharge: 5
+    startingCharge: 10
+    pricePerJoule: 0.15
+    canRecharge: false
+  - type: PowerCell
+  - type: Extractable
+    juiceSolution:
+      reagents:
+      - ReagentId: Zinc
+        Quantity: 1
+  - type: Tag
+    tags:
+    - PowerCell
+    - PowerCellMicro
+    - PowerCellAA
