@@ -8,37 +8,37 @@
         - to: windowDirectionalCorner
           steps:
             - material: Glass
-              amount: 1
+              amount: 2
               doAfter: 2
 
         - to: windowReinforcedDirectionalCorner
           steps:
             - material: ReinforcedGlass
-              amount: 1
+              amount: 2
               doAfter: 3
 
         - to: plasmaWindowDirectionalCorner
           steps:
             - material: PlasmaGlass
-              amount: 1
+              amount: 2
               doAfter: 2
 
         - to: plasmaReinforcedWindowDirectionalCorner
           steps:
             - material: ReinforcedPlasmaGlass
-              amount: 1
+              amount: 2
               doAfter: 3
 
         - to: uraniumWindowDirectionalCorner
           steps:
             - material: UraniumGlass
-              amount: 1
+              amount: 2
               doAfter: 2
 
         - to: uraniumReinforcedWindowDirectionalCorner
           steps:
             - material: ReinforcedUraniumGlass
-              amount: 1
+              amount: 2
               doAfter: 3
 
     - node: windowDirectionalCorner
@@ -48,7 +48,7 @@
           completed:
             - !type:GivePrototype
               prototype: SheetGlass1
-              amount: 1
+              amount: 2
             - !type:DeleteEntity {}
           steps:
             - tool: Screwing
@@ -63,7 +63,7 @@
           completed:
             - !type:GivePrototype
               prototype: SheetRGlass1
-              amount: 1
+              amount: 2
             - !type:DeleteEntity {}
           steps:
             - tool: Screwing
@@ -82,7 +82,7 @@
           completed:
             - !type:GivePrototype
               prototype: SheetPGlass1
-              amount: 1
+              amount: 2
             - !type:DeleteEntity {}
           steps:
             - tool: Screwing
@@ -101,7 +101,7 @@
           completed:
             - !type:GivePrototype
               prototype: SheetRPGlass1
-              amount: 1
+              amount: 2
             - !type:DeleteEntity {}
           steps:
             - tool: Screwing
@@ -120,7 +120,7 @@
           completed:
             - !type:GivePrototype
               prototype: SheetUGlass1
-              amount: 1
+              amount: 2
             - !type:DeleteEntity {}
           steps:
             - tool: Screwing
@@ -139,7 +139,7 @@
           completed:
             - !type:GivePrototype
               prototype: SheetRUGlass1
-              amount: 1
+              amount: 2
             - !type:DeleteEntity {}
           steps:
             - tool: Screwing

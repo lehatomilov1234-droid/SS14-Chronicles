@@ -10,8 +10,8 @@
         value: false
       steps:
       - material: Steel
-        amount: 4
-        doAfter: 2
+        amount: 8
+        doAfter: 6
 
   - node: assembly
     entity: WindoorAssembly
@@ -26,7 +26,7 @@
       steps:
       - material: Glass
         amount: 5
-        doAfter: 1
+        doAfter: 3
 
     #to plasma
     - to: pglass
@@ -35,7 +35,7 @@
       steps:
       - material: PlasmaGlass
         amount: 5
-        doAfter: 1
+        doAfter: 3
 
     #to uranium
     - to: uglass
@@ -44,7 +44,7 @@
       steps:
       - material: UraniumGlass
         amount: 5
-        doAfter: 1
+        doAfter: 3
 
     #back to start
     - to: start
@@ -54,11 +54,11 @@
       completed:
       - !type:SpawnPrototype
         prototype: SheetSteel1
-        amount: 4
+        amount: 8
       - !type:DeleteEntity {}
       steps:
       - tool: Welding
-        doAfter: 2
+        doAfter: 3
 
   #region normal windoor node
   - node: glass
@@ -70,7 +70,7 @@
       steps:
       - material: Cable
         amount: 5
-        doAfter: 1
+        doAfter: 3
     - to: assembly
       conditions:
       - !type:EntityAnchored
@@ -104,7 +104,7 @@
         amount: 5
       steps:
       - tool: Cutting
-        doAfter: 1
+        doAfter: 2
 
   - node: electronics
     entity: WindoorAssembly
@@ -132,7 +132,7 @@
         emptyAtUser: true
       steps:
       - tool: Anchoring
-        doAfter: 1
+        doAfter: 2
 
     - to: medSecurityUnfinished
       conditions:
@@ -153,7 +153,7 @@
       steps:
       - material: Cable
         amount: 5
-        doAfter: 1
+        doAfter: 3
     - to: assembly
       conditions:
       - !type:EntityAnchored
@@ -179,7 +179,7 @@
         icon:
           sprite: "Objects/Misc/module.rsi"
           state: "door_electronics"
-        doAfter: 1
+        doAfter: 2
     - to: pglass
       completed:
       - !type:SpawnPrototype
@@ -187,7 +187,7 @@
         amount: 5
       steps:
       - tool: Cutting
-        doAfter: 1
+        doAfter: 2
 
   - node: pelectronics
     entity: WindoorAssemblyPlasma
@@ -215,7 +215,7 @@
         emptyAtUser: true
       steps:
       - tool: Anchoring
-        doAfter: 1
+        doAfter: 2
 
     - to: medSecurityUnfinished
       conditions:
@@ -236,7 +236,7 @@
       steps:
       - material: Cable
         amount: 5
-        doAfter: 1
+        doAfter: 3
     - to: assembly
       conditions:
       - !type:EntityAnchored
@@ -262,7 +262,7 @@
         icon:
           sprite: "Objects/Misc/module.rsi"
           state: "door_electronics"
-        doAfter: 1
+        doAfter: 2
     - to: uglass
       completed:
       - !type:SpawnPrototype
@@ -270,7 +270,7 @@
         amount: 5
       steps:
       - tool: Cutting
-        doAfter: 1
+        doAfter: 2
 
   - node: uelectronics
     entity: WindoorAssemblyUranium
@@ -298,7 +298,7 @@
         emptyAtUser: true
       steps:
       - tool: Anchoring
-        doAfter: 1
+        doAfter: 2
 
     - to: medSecurityUnfinished
       conditions:
