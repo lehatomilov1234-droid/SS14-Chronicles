@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Chronicles",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "dura_sell_1"
+    },
+    {
+      "name": "dura_sell_2"
+    },
+    {
+      "name": "micro_dura_sell"
+    }
+  ]
+}

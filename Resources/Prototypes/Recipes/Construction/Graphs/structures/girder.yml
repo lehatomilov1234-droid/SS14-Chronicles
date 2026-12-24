@@ -52,7 +52,7 @@
             - !type:EntityAnchored {}
           steps:
             - material: Plasteel
-              amount: 6
+              amount: 4
               doAfter: 4
             - tool: Welding
               doAfter: 5
@@ -279,7 +279,7 @@
             - !type:EntityAnchored { }
           steps:
             - material: Plasteel
-              amount: 6
+              amount: 4
               doAfter: 4
             - tool: Welding
               doAfter: 5
@@ -297,7 +297,7 @@
             - tool: Screwing
               doAfter: 2
             - material: Plasteel
-              amount: 6
+              amount: 4
               doAfter: 4
 
         - to: diagonalshuttleWall
@@ -321,7 +321,7 @@
               southRotation: true
             - !type:SpawnPrototype
               prototype: SheetPlasteel1
-              amount: 6
+              amount: 4
           conditions:
             - !type:EntityAnchored { }
           steps:
@@ -335,7 +335,7 @@
           completed:
             - !type:SpawnPrototype
               prototype: SheetPlasteel1
-              amount: 6
+              amount: 4
           steps:
             - tool: Cutting
               doAfter: 1
@@ -387,7 +387,7 @@
           completed:
             - !type:SpawnPrototype
               prototype: SheetPlasteel1
-              amount: 6
+              amount: 4
           steps:
             - tool: Cutting
               doAfter: 1
@@ -439,7 +439,7 @@
           completed:
             - !type:SpawnPrototype
               prototype: SheetPlasteel1
-              amount: 6
+              amount: 4
             - !type:SpawnPrototype
               prototype: PartRodMetal1
               amount: 4

@@ -10,7 +10,7 @@
         value: false
       steps:
       - material: Steel
-        amount: 5
+        amount: 8
         doAfter: 2
 
   - node: assembly
@@ -33,7 +33,7 @@
       completed:
       - !type:SpawnPrototype
         prototype: SheetSteel1
-        amount: 5
+        amount: 8
       - !type:DeleteEntity {}
       steps:
       - tool: Welding

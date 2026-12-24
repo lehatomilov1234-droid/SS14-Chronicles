@@ -5,7 +5,7 @@
 - type: entity
   name: Орбитальный газовый коллектор
   description: Пассивный компрессор-воздухозаборник, улавливающий разреженные газы с высокой орбиты. Требует фильтрации полученной смеси.
-  id: ChroniclesGasCollector
+  id: GasCollector
   suffix: Chronicles, 300kPa
   placement:
     mode: SnapgridCenter
@@ -30,8 +30,20 @@
         - Anchorable
     - type: Pullable
     - type: Sprite
-      sprite: Structures/Piping/Atmospherics/miners.rsi
-      state: miner
+      sprite: _Chronicles/Structures/gas_collector.rsi
+      layers:
+        - state: base
+        - state: active
+          map: ["enum.PowerDeviceVisualLayers.Powered"]
+          shader: unshaded
+          visible: false
+    - type: Appearance
+    - type: GenericVisualizer
+      visuals:
+        enum.PowerDeviceVisuals.Powered:
+          enum.PowerDeviceVisualLayers.Powered:
+            True: { visible: true }
+            False: { visible: false }
     - type: ApcPowerReceiver
       powerLoad: 1500
     - type: ExtensionCableReceiver

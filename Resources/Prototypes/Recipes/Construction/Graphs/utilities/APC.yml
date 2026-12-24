@@ -7,7 +7,7 @@
         - to: apcFrame
           steps:
             - material: Steel
-              amount: 3
+              amount: 4
               doAfter: 2
 
     - node: apcFrame
@@ -25,7 +25,7 @@
           completed:
             - !type:GivePrototype
               prototype: SheetSteel1
-              amount: 3
+              amount: 4
             - !type:DeleteEntity {}
           steps:
             - tool: Screwing

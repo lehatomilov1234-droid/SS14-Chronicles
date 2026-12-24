@@ -7,37 +7,37 @@
         - to: plasmaWindowDiagonal
           steps:
             - material: PlasmaGlass
-              amount: 4
+              amount: 6
               doAfter: 2
 
         - to: reinforcedWindowDiagonal
           steps:
             - material: ReinforcedGlass
-              amount: 4
+              amount: 6
               doAfter: 2
 
         - to: reinforcedPlasmaWindowDiagonal
           steps:
             - material: ReinforcedPlasmaGlass
-              amount: 4
+              amount: 6
               doAfter: 3
 
         - to: uraniumWindowDiagonal
           steps:
             - material: UraniumGlass
-              amount: 4
+              amount: 6
               doAfter: 2
 
         - to: reinforcedUraniumWindowDiagonal
           steps:
             - material: ReinforcedUraniumGlass
-              amount: 4
+              amount: 6
               doAfter: 3
 
         - to: windowDiagonal
           steps:
             - material: Glass
-              amount: 4
+              amount: 6
               doAfter: 3
 
     - node: windowDiagonal
@@ -47,7 +47,7 @@
           completed:
             - !type:GivePrototype
               prototype: SheetGlass1
-              amount: 4
+              amount: 6
             - !type:DeleteEntity {}
           steps:
             - tool: Screwing
@@ -62,7 +62,7 @@
           completed:
             - !type:GivePrototype
               prototype: SheetRGlass1
-              amount: 4
+              amount: 6
             - !type:DeleteEntity {}
           steps:
             - tool: Welding
@@ -85,7 +85,7 @@
           completed:
             - !type:GivePrototype
               prototype: SheetPGlass1
-              amount: 4
+              amount: 6
             - !type:DeleteEntity {}
           steps:
             - tool: Screwing
@@ -104,7 +104,7 @@
           completed:
             - !type:GivePrototype
               prototype: SheetRPGlass1
-              amount: 4
+              amount: 6
             - !type:DeleteEntity {}
           steps:
             - tool: Welding
@@ -127,7 +127,7 @@
           completed:
             - !type:GivePrototype
               prototype: SheetUGlass1
-              amount: 4
+              amount: 6
             - !type:DeleteEntity {}
           steps:
             - tool: Screwing
@@ -146,7 +146,7 @@
           completed:
             - !type:GivePrototype
               prototype: SheetRUGlass1
-              amount: 4
+              amount: 6
             - !type:DeleteEntity {}
           steps:
             - tool: Welding

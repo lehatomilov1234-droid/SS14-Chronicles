@@ -7,43 +7,43 @@
         - to: plasmaWindow
           steps:
             - material: PlasmaGlass
-              amount: 4
+              amount: 6
               doAfter: 2
 
         - to: reinforcedWindow
           steps:
             - material: ReinforcedGlass
-              amount: 4
+              amount: 6
               doAfter: 2
 
         - to: tintedWindow
           steps:
             - material: ReinforcedGlass
-              amount: 4
+              amount: 6
               doAfter: 2
 
         - to: reinforcedPlasmaWindow
           steps:
             - material: ReinforcedPlasmaGlass
-              amount: 4
+              amount: 6
               doAfter: 3
 
         - to: uraniumWindow
           steps:
             - material: UraniumGlass
-              amount: 4
+              amount: 6
               doAfter: 2
 
         - to: reinforcedUraniumWindow
           steps:
             - material: ReinforcedUraniumGlass
-              amount: 4
+              amount: 6
               doAfter: 3
 
         - to: window
           steps:
             - material: Glass
-              amount: 4
+              amount: 6
               doAfter: 3
 
         - to: shuttleWindow
@@ -51,7 +51,7 @@
             - material: Plasteel
               amount: 4
             - material: ReinforcedGlass
-              amount: 4
+              amount: 6
               doAfter: 4
 
     - node: window
@@ -61,7 +61,7 @@
           completed:
             - !type:GivePrototype
               prototype: SheetGlass1
-              amount: 4
+              amount: 6
             - !type:DeleteEntity {}
           steps:
             - tool: Screwing
@@ -76,7 +76,7 @@
           completed:
             - !type:GivePrototype
               prototype: SheetRGlass1
-              amount: 4
+              amount: 6
             - !type:DeleteEntity {}
           steps:
             - tool: Welding
@@ -99,7 +99,7 @@
           completed:
             - !type:GivePrototype
               prototype: SheetRGlass1
-              amount: 4
+              amount: 6
             - !type:DeleteEntity {}
           steps:
             - tool: Screwing
@@ -118,7 +118,7 @@
           completed:
             - !type:GivePrototype
               prototype: SheetPGlass1
-              amount: 4
+              amount: 6
             - !type:DeleteEntity {}
           steps:
             - tool: Screwing
@@ -137,7 +137,7 @@
           completed:
             - !type:GivePrototype
               prototype: SheetRPGlass1
-              amount: 4
+              amount: 6
             - !type:DeleteEntity {}
           steps:
             - tool: Welding
@@ -160,7 +160,7 @@
           completed:
             - !type:GivePrototype
               prototype: SheetUGlass1
-              amount: 4
+              amount: 6
             - !type:DeleteEntity {}
           steps:
             - tool: Screwing
@@ -179,7 +179,7 @@
           completed:
             - !type:GivePrototype
               prototype: SheetRUGlass1
-              amount: 4
+              amount: 6
             - !type:DeleteEntity {}
           steps:
             - tool: Welding
@@ -202,7 +202,7 @@
           completed:
             - !type:GivePrototype
               prototype: SheetRGlass1
-              amount: 4
+              amount: 6
             - !type:GivePrototype
               prototype: SheetPlasteel1
               amount: 4
