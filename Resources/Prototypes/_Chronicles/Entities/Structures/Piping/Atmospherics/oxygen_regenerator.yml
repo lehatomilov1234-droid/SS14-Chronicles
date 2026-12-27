@@ -1,111 +1,103 @@
 # Chronicles-Atmos-Start
 # Author: Chronicles Dev Team
-# Description: Orbital ChroniclesOxygenRegenerator
+# Description: Portable OxygenRegenerator (APC Powered) & Filter Cartridge
 
-# Chronicles-Atmos-Start
 - type: entity
-  parent: GasBinaryBase
-  id: ChroniclesOxygenRegenerator
-  name: регенератор кислорода
-  description: Автономный проточный конвертер замкнутого цикла. Поглощает углекислый газ и выделяет чистый кислород за счет сменных химических картриджей. Не требует внешнего электропитания.
-  suffix: Chronicles, Автономный
-  placement:
-    mode: SnapgridCenter
+  id: OxygenRegenerator
+  parent: BaseStructureDynamic
+  name: Переносной регенератор кислорода
+  description: Компактное устройство для регенерации кислорода, запитывается от маловольтной электросети и преобразует углекислый газ в кислород за счет сменных картриджей.
+  suffix: Chronicles
   components:
-    - type: Clickable
-    - type: InteractionOutline
+    - type: Transform
+      anchored: false
+      noRot: true
     - type: Physics
-      canCollide: false
+      bodyType: Dynamic
     - type: Fixtures
       fixtures:
         fix1:
           shape:
             !type:PhysShapeAabb
-            bounds: "-0.25,-0.25,0.25,0.25"
+            bounds: "-0.45,-0.45,0.45,0.45"
           density: 190
           mask:
             - MachineMask
-    - type: Transform
-      anchored: true
-      noRot: false
-    - type: Anchorable
-      flags:
-        - Anchorable
-    - type: Pullable
-    - type: Rotatable
+          layer:
+            - MachineLayer
+    - type: AtmosDevice
+      joinSystem: true
+    - type: ApcPowerReceiver
+      powerLoad: 500
+    - type: ExtensionCableReceiver
     - type: Sprite
-      sprite: Structures/Piping/Atmospherics/gasfilter.rsi
+      sprite: _Chronicles/Structures/Piping/Atmospherics/oxygen_regenerator.rsi
+      noRot: true
       layers:
-        - sprite: Structures/Piping/Atmospherics/pipe.rsi
-          state: pipeBinaryConnectors
-          map: [ "enum.PipeVisualLayers.Pipe" ]
-        - state: gasFilter
-          map: [ "base" ]
-        - state: gasFilterOn
+        - state: oxygengen_off_no_filter
           map: [ "enum.OxygenRegeneratorVisuals.State" ]
-          shader: unshaded
     - type: Appearance
     - type: GenericVisualizer
       visuals:
         enum.OxygenRegeneratorVisuals.State:
           enum.OxygenRegeneratorVisuals.State:
-            Off: { visible: false }
-            NoCartridge: { visible: true, color: "#ff3333" }
-            Depleted: { visible: true, color: "#ff9900" }
-            Active: { visible: true, color: "#33ff66" }
-    - type: PipeColorVisuals
+            OffNoCartridge: { state: oxygengen_off_no_filter }
+            OffCartridge: { state: oxygengen_off_filter }
+            OnNoCartridge: { state: oxygengen_on_no_filter }
+            Depleted: { state: oxygengen_on_filter_bad }
+            Active: { state: oxygengen_on_filter_good }
     - type: NodeContainer
       nodes:
-        inlet:
-          !type:PipeNode
+        port:
+          !type:PortablePipeNode
           nodeGroupID: Pipe
-          pipeDirection: North
-        outlet:
-          !type:PipeNode
-          nodeGroupID: Pipe
-          pipeDirection: South
+          rotationsEnabled: false
+          volume: 1
     - type: ContainerContainer
       containers:
         cartridge_slot: !type:ContainerSlot {}
     - type: ItemSlots
     - type: OxygenRegenerator
-      transferRate: 20
-      maxOutletPressure: 300
+      co2ProcessRate: 0.5
+      maxPortPressure: 300
       conversionEfficiency: 0.65
-      impurityWearMultiplier: 0.25
       heatPerMoleCO2: 1200
       cartridgeSlot:
         name: Картридж регенерации
+        startingItem: OxygenFilterCartridge
         ejectOnInteract: true
         whitelist:
           components:
             - OxygenFilterCartridge
     - type: GuideHelp
       guides:
-        - GasMiningAndStorage
+        - PortableScrubber
 
 - type: entity
   parent: BaseItem
-  id: ChroniclesOxygenFilterCartridge
-  name: регенеративный картридж O2
-  description: Сменный химический поглотитель на основе надпероксида. Преобразует углекислый газ в кислород и постепенно забивается от примесей.
+  id: OxygenFilterCartridge
+  name: Регенеративный картридж O2
+  description: Сменный химический поглотитель. Преобразует углекислый газ в кислород и постепенно забивается.
   suffix: Chronicles
   components:
     - type: Item
       size: Normal
     - type: Sprite
-      sprite: Objects/Tools/welder.rsi
+      sprite: _Chronicles/Structures/Piping/Atmospherics/oxygen_regenerator.rsi
       layers:
-        - state: icon
-          map: [ "enum.OxygenCartridgeVisuals.Depleted" ]
+        - state: oxygen_filter_ok
+          map: [ "enum.OxygenCartridgeVisuals.State" ]
     - type: Appearance
     - type: GenericVisualizer
       visuals:
-        enum.OxygenCartridgeVisuals.Depleted:
-          enum.OxygenCartridgeVisuals.Depleted:
-            True: { color: "#555555" }
-            False: { color: "#ffffff" }
+        enum.OxygenCartridgeVisuals.State:
+          enum.OxygenCartridgeVisuals.State:
+            Full: { state: oxygen_filter_ok }
+            Damaged75: { state: oxygen_filter_75_bad }
+            Damaged50: { state: oxygen_filter_50_bad }
+            Damaged25: { state: oxygen_filter_25_bad }
+            Depleted: { state: oxygen_filter_bad }
     - type: OxygenFilterCartridge
-      currentCharge: 200
-      maxCharge: 200
+      currentCharge: 250
+      maxCharge: 250
 # Chronicles-Atmos-End

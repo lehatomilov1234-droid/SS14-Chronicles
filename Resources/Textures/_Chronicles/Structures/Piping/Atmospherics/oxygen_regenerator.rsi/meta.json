@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Chronicles",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "oxygen_filter_25_bad"
+    },
+    {
+      "name": "oxygen_filter_50_bad"
+    },
+    {
+      "name": "oxygen_filter_75_bad"
+    },
+    {
+      "name": "oxygen_filter_bad"
+    },
+    {
+      "name": "oxygen_filter_ok"
+    },
+    {
+      "name": "oxygengen_off_filter"
+    },
+    {
+      "name": "oxygengen_off_no_filter"
+    },
+    {
+      "name": "oxygengen_on_filter_bad"
+    },
+    {
+      "name": "oxygengen_on_filter_good"
+    },
+    {
+      "name": "oxygengen_on_no_filter"
+    }
+  ]
+}

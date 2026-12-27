@@ -1,6 +1,6 @@
 // Project: SS14 Chronicles
 // Author: Chronicles Dev Team
-// Description: AutoGenerateComponentState.
+// Description: OxygenRegenerator component powered by APC network with static CO2 processing rate.
 
 using Content.Shared.Containers.ItemSlots;
 using Robust.Shared.GameStates;
@@ -20,22 +20,16 @@ public sealed partial class OxygenRegeneratorComponent : Component
     public bool Enabled = true;
 
     [DataField]
-    public string InletName = "inlet";
+    public string PortName = "port";
 
     [DataField]
-    public string OutletName = "outlet";
+    public float Co2ProcessRate = 0.5f;
 
     [DataField]
-    public float TransferRate = 20f;
-
-    [DataField]
-    public float MaxOutletPressure = 300f;
+    public float MaxPortPressure = 300f;
 
     [DataField]
     public float ConversionEfficiency = 0.65f;
-
-    [DataField]
-    public float ImpurityWearMultiplier = 0.25f;
 
     [DataField]
     public float HeatPerMoleCO2 = 1200f;
@@ -44,14 +38,16 @@ public sealed partial class OxygenRegeneratorComponent : Component
 [Serializable, NetSerializable]
 public enum OxygenRegeneratorVisuals : byte
 {
-    State
+    State,
+    Draining
 }
 
 [Serializable, NetSerializable]
 public enum OxygenRegeneratorState : byte
 {
-    Off,
-    NoCartridge,
-    Depleted,
-    Active
+    OffNoCartridge, // oxygengen_off_no_filter
+    OffCartridge,   // oxygengen_off_filter
+    OnNoCartridge,  // oxygengen_on_no_filter
+    Depleted,       // oxygengen_on_filter_bad
+    Active          // oxygengen_on_filter_good
 }
