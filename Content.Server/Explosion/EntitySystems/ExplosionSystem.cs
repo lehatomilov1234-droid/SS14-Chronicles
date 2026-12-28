@@ -1,3 +1,4 @@
+using Content.Shared._RMC14.Explosion;
 using System.Linq;
 using System.Numerics;
 using Content.Server.Administration.Logs;
@@ -328,6 +329,13 @@ public sealed partial class ExplosionSystem : SharedExplosionSystem
         };
         _explosionQueue.Enqueue(boom);
         _queuedExplosions.Add(boom);
+        // Sunrise added start
+        if (!cause.HasValue)
+            return;
+
+        var ev = new CMExplosiveTriggeredEvent();
+        RaiseLocalEvent(cause.Value, ref ev);
+        // Sunrise added end
     }
 
     /// <summary>
